@@ -1,0 +1,62 @@
+version: 2
+
+sources:
+  - name: synthea_source
+    schema: source
+    description: >-
+      We use the three PostgreSQL tables we loaded from our Phase 1 Synthea sample.
+    tables:
+      - name: patients
+        description: "We have one row for each patient in our sample."
+        columns:
+          - name: patient_id
+            description: "We use the original patient UUID as the primary key."
+          - name: birth_date
+            description: >-
+              We need the patient's date of birth. The source gives a date only.
+          - name: death_date
+            description: >-
+              The patient's recorded date of death. We keep NULL when the date is missing.
+          - name: gender
+            description: >-
+              We keep the nonblank gender value given in the source file. We allow new values.
+      - name: organizations
+        description: >-
+          We have one row for each organisation. We also keep the ones with no visits.
+        columns:
+          - name: organization_id
+            description: "We use the original organisation UUID as the primary key."
+          - name: name
+            description: >-
+              The name in the source file. Two organisations can have the same name.
+          - name: city
+            description: >-
+              The city in the source file. We need this value for each organisation.
+          - name: state
+            description: "The state in the source file. We keep NULL if it is missing."
+      - name: encounters
+        description: >-
+          We keep each visit as one row. Each visit links to one patient and one organisation.
+          The cost here is the base cost of the visit.
+        columns:
+          - name: encounter_id
+            description: "We use the original visit UUID as the primary key."
+          - name: patient_id
+            description: "We use this ID to link each visit to a row in source.patients."
+          - name: organization_id
+            description: >-
+              We use this ID to link each visit to a row in source.organizations.
+          - name: start_time
+            description: >-
+              We need the start time of each visit. Its type is timestamp with time zone.
+          - name: stop_time
+            description: >-
+              We keep the end time as a timestamp with time zone. A missing end time gives
+              NULL.
+          - name: encounter_class
+            description: >-
+              We store the visit class in lower case when we load Phase 1. It must have a
+              value.
+          - name: base_encounter_cost
+            description: >-
+              We keep the base cost of one visit as an exact amount in US dollars.
