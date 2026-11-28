@@ -1,0 +1,28 @@
+eas550_phase2:
+  target: "{{ env_var('DBT_TARGET', 'dev') }}"
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('PGHOST') }}"
+      port: "{{ env_var('PGPORT') | int }}"
+      dbname: "{{ env_var('PGDATABASE') }}"
+      user: "{{ env_var('PGUSER') }}"
+      password: "{{ env_var('PGPASSWORD') }}"
+      sslmode: "{{ env_var('PGSSLMODE') }}"
+      schema: "{{ env_var('DBT_SCHEMA', 'analytics') }}"
+      threads: 4
+      connect_timeout: 10
+      retries: 1
+    #Fixed credentials.
+    ci:
+      type: postgres
+      host: 127.0.0.1
+      port: 5432
+      dbname: eas550_ci
+      user: phase2_ci
+      password: phase2_ci_test_only
+      sslmode: disable
+      schema: analytics
+      threads: 2
+      connect_timeout: 10
+      retries: 1
