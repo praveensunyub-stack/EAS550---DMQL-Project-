@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="990" viewBox="0 0 1240 990" role="img" aria-labelledby="title desc">
+  <title id="title">Our Phase 2 star schema for patient visits</title>
+  <desc id="desc">We keep one row per visit in the fact table. Each visit links to one patient and one organisation. We keep its base cost and its duration in seconds if an end time is available. The two dimensions include all source patients and organisations.</desc>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #172438; }
+    .title { font-size: 30px; font-weight: 700; }
+    .subtitle { font-size: 17px; fill: #50627a; }
+    .table { fill: white; stroke: #afbece; stroke-width: 1.5; }
+    .dimhead { fill: #14636d; }
+    .facthead { fill: #173e59; }
+    .heading { font-size: 21px; font-weight: 700; fill: white; }
+    .col { font-size: 17px; }
+    .type { font-size: 15px; fill: #50627a; }
+    .key { font-size: 12px; font-weight: 700; fill: #006d77; }
+    .note { font-size: 16px; fill: #40556c; }
+    .edge { fill: none; stroke: #29717a; stroke-width: 2.5; }
+    .card { font-size: 18px; font-weight: 700; fill: #205562; }
+    .line { stroke: #e2e8ef; stroke-width: 1; }
+  </style>
+  <rect width="1240" height="990" fill="#f5f8fc"/>
+  <text x="60" y="61" class="title">Our star schema for patient visits</text>
+  <text x="60" y="94" class="subtitle">EAS 550 • Phase 2 • Our PostgreSQL schema is analytics</text>
+
+  <rect x="60" y="175" width="440" height="230" rx="8" class="table"/>
+  <path d="M68 175H492Q500 175 500 183V223H60V183Q60 175 68 175" class="dimhead"/>
+  <text x="80" y="207" class="heading">dim_patients</text>
+  <text x="80" y="256" class="key">PK*</text><text x="126" y="256" class="col">patient_id</text><text x="350" y="256" class="type">UUID</text>
+  <line x1="80" y1="270" x2="480" y2="270" class="line"/>
+  <text x="126" y="297" class="col">birth_date</text><text x="350" y="297" class="type">DATE</text>
+  <text x="126" y="333" class="col">death_date</text><text x="350" y="333" class="type">DATE • NULL</text>
+  <text x="126" y="369" class="col">gender</text><text x="350" y="369" class="type">TEXT</text>
+
+  <rect x="740" y="175" width="440" height="230" rx="8" class="table"/>
+  <path d="M748 175H1172Q1180 175 1180 183V223H740V183Q740 175 748 175" class="dimhead"/>
+  <text x="760" y="207" class="heading">dim_organizations</text>
+  <text x="760" y="256" class="key">PK*</text><text x="806" y="256" class="col">organization_id</text><text x="1030" y="256" class="type">UUID</text>
+  <line x1="760" y1="270" x2="1160" y2="270" class="line"/>
+  <text x="806" y="297" class="col">name</text><text x="1030" y="297" class="type">TEXT</text>
+  <text x="806" y="333" class="col">city</text><text x="1030" y="333" class="type">TEXT</text>
+  <text x="806" y="369" class="col">state</text><text x="1030" y="369" class="type">TEXT • NULL</text>
+
+  <path d="M280 405V465H470V525" class="edge"/>
+  <path d="M960 405V465H770V525" class="edge"/>
+  <text x="298" y="435" class="card">1</text>
+  <text x="487" y="512" class="card">0..*</text>
+  <text x="978" y="435" class="card">1</text>
+  <text x="713" y="512" class="card">0..*</text>
+  <text x="316" y="455" class="note">patient_id</text>
+  <text x="794" y="455" class="note">organization_id</text>
+
+  <rect x="340" y="525" width="560" height="425" rx="8" class="table"/>
+  <path d="M348 525H892Q900 525 900 533V573H340V533Q340 525 348 525" class="facthead"/>
+  <text x="360" y="557" class="heading">fact_encounters</text>
+  <text x="360" y="606" class="key">PK*</text><text x="406" y="606" class="col">encounter_id</text><text x="680" y="606" class="type">UUID</text>
+  <line x1="360" y1="619" x2="880" y2="619" class="line"/>
+  <text x="360" y="646" class="key">FK*</text><text x="406" y="646" class="col">patient_id</text><text x="680" y="646" class="type">UUID</text>
+  <text x="360" y="678" class="key">FK*</text><text x="406" y="678" class="col">organization_id</text><text x="680" y="678" class="type">UUID</text>
+  <text x="406" y="710" class="col">start_time</text><text x="680" y="710" class="type">TIMESTAMPTZ</text>
+  <text x="406" y="742" class="col">stop_time</text><text x="680" y="742" class="type">TIMESTAMPTZ • NULL</text>
+  <text x="406" y="774" class="col">encounter_date</text><text x="680" y="774" class="type">DATE • UTC</text>
+  <text x="406" y="806" class="col">encounter_class</text><text x="680" y="806" class="type">TEXT</text>
+  <text x="406" y="838" class="col">base_encounter_cost</text><text x="680" y="838" class="type">NUMERIC(14,2) • USD</text>
+  <text x="406" y="870" class="col">duration_seconds</text><text x="680" y="870" class="type">NUMERIC • NULL</text>
+  <text x="406" y="902" class="col">is_after_death</text><text x="680" y="902" class="type">BOOLEAN</text>
+
+</svg>
