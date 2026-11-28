@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: stg_patients
+    description: >-
+      We selected the necessary fields and named them. 
+      We retained all the patient data and employed the same data types validated in Phase 1.
+    columns:
+      - name: patient_id
+        description: Original patient UUID; one row per patient.
+      - name: birth_date
+        description: Recorded birth date.
+      - name: death_date
+        description: Nullable recorded death date.
+      - name: gender
+        description: Nonblank source gender value.
+  - name: stg_organizations
+    description: >-
+      Thin view retaining every source organization, including unreferenced
+      organizations, with the validated Phase 1 types.
+    columns:
+      - name: organization_id
+        description: Original organization UUID; one row per organization.
+      - name: name
+        description: Organization display name, not a unique key.
+      - name: city
+        description: Recorded organization city.
+      - name: state
+        description: Nullable recorded organization state.
+  - name: stg_encounters
+    description: >-
+      One source encounter per row with unchanged UUIDs, timestamps, class, and
+      exact base cost. We do not filter chronology warnings or missing stop times.
+    columns:
+      - name: encounter_id
+        description: Original encounter UUID; source event grain.
+      - name: patient_id
+        description: Required source patient UUID.
+      - name: organization_id
+        description: Required source organization UUID.
+      - name: start_time
+        description: Required timezone-aware start instant.
+      - name: stop_time
+        description: Nullable timezone-aware end instant.
+      - name: encounter_class
+        description: Validated source encounter class.
+      - name: base_encounter_cost
+        description: Exact nonnegative base encounter cost in USD.
