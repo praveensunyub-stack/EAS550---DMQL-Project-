@@ -16,3 +16,20 @@ In our recording, at the beginning, a small dataset was checked that contained 2
 There are 10 cases where the starting time was later than the patient's death date. We retained all the records. All ten are Synthea "Death Certification" encounters, which the simulator schedules after death, so they are valid. We did not make any changes to any original value. The results are visible in the verification report.
 
 We all three have worked together in implementing and testing this project. Sometimes we even took help from AI while debugging the code in case there were any errors. After doing the error corrections, we executed the test again and did the verification.
+
+## Phase 2
+
+During our full loads, we received 111 patients, 267 organizations and 5,059 encounters. There was no row correction or rejection. We also checked the keys, row hashes, total cost, and total duration and found that they match for both executions. [Verification](../evidence/recorded/verify2.json) · [Rerun comparison](../evidence/recorded/rerun_comparison.json)
+
+In our analysis, we have come across ten visits, where the start date of the visit was later than the date of death of the patient. Since the original Synthea CSV file mentioned these ten visits as ‘Death Certification’, we left them as they are in the phase 2 fact table. [Encounter model](../dbt_project/models/marts/fact_encounters.sql)
+
+## Phase 2 — dbt and query checks
+
+Two databases were utilized for performing the automated tests.
+
+- In the full sample data set, all visits have a value of `stop_time`. In the fixture data, there is one visit that does not have `stop_time` and will help us find out whether the duration of the visit is returned as `NULL`.
+- All 20 dbt tests have passed on the full sample data. Total visit cost is $609,964.59 and total duration of visits with `stop_time` is 89,458,859 seconds. [Full build](../evidence/phase2/recorded/full/checks.json) · [Source totals](../evidence/recorded/verify2.json)
+- One visit out of three visits in the fixture data set was removed. Only `fact_expected_row_count` test has failed. After the script inserted back this removed visit, all 20 tests have passed again. [Failure and recovery](../evidence/phase2/recorded/fixture/failure_demonstration.json)
+- 248 rows were retrieved by the monthly query with both plans. Script recorded the execution time five times per each plan. When the comparison was done, the index created for testing was deleted. [Plan comparison](../evidence/phase2/recorded/performance/comparison.json)
+
+
