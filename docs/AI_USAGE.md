@@ -2,19 +2,30 @@
 
 ## AI Tools and Purpose
 
-We got some assistance from AI in case we encountered some errors in our program and needed to get help to correct them.
+Team: Praveen, Akshitha and Thomas.
 
-The development of the database design, coding, and testing of our project was done by our team. The major use of AI in our case was in error understanding and correction suggestions.
+Phase 1 and Phase 2
+
+AI was applied to assist us in finding out and correcting certain mistakes in the Python coding and PostgresSQL connections and data loading.
 
 ## Prompt Summaries
 
-1. We asked AI to clarify the errors that occurred during the execution of our Python code for data verification and loading.
-2. Moreover, we sought advice from AI to solve the testing errors and interpret the outcomes of our verification tests.
+Help with fixing Python and PostgreSQL connection errors.
+
+Understanding the errors while loading and verifying the data.
 
 ## Testing and Verification
 
-We evaluated the suggestions provided by AI before proceeding with any modifications. We performed a code and SQL query review, made the necessary adjustments, and re-ran the test to ensure that all is good.
+We did the following checks in Phase 1 and Phase 2:
 
-We also performed a database row count evaluation, table relationship evaluation, and data load evaluation to ensure that there are no problems.
+Phase 1 data loads produced identical row counts for both runs, with the total cost and duration being identical as well.
 
-It is our responsibility as a group of three to comprehend the code, SQL query, database design, and the results that we have submitted.
+All 20 dbt tests performed in Phase 2 succeeded in running against the full data set.
+
+Once I had added the missing visit to the fixture, all the tests had passed again.
+
+The monthly report provided identical row count of 248 in either case of index usage.
+
+Team Accountability:
+
+All three team members are accountable for comprehending the database design, coding, queries, testing and results that were submitted in the two phases.
