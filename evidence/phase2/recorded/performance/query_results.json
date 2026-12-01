@@ -1,0 +1,5334 @@
+{
+  "01_organization_monthly.sql": [
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "0caa0116-ef9a-3d4c-bcff-9c405a9d2bda",
+      "organization_name": "TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "0fab3c4e-a028-39a6-b15a-be5a88b6aa2a",
+      "organization_name": "ENCOMPASS HEALTH REHAB HOSPITAL OF WESTERN MASS",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "15d4c950-4691-3996-b4c4-bf06bfb58ff7",
+      "organization_name": "HOLY FAMILY HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "18b1bb7e-2f93-3253-a7ae-d19c13ffeaa1",
+      "organization_name": "GARDEN STATE HEALTHCARE ASSOCIATES LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-01-01",
+      "organization_id": "2836d9ac-c6a6-39d1-8f13-fdf0fc8928f4",
+      "organization_name": "TEWKSBURY HOSPITAL",
+      "total_base_encounter_cost": "313.68"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "41e2a44c-477c-3511-96f9-12c476aa3b6a",
+      "organization_name": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "65eda534-1bdc-3192-8d02-1c3764447790",
+      "organization_name": "PERSONAL PHYSICIANS HEALTHCARE PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "a537b406-fdfa-36b4-84da-12512e7e6c63",
+      "organization_name": "STEWARD ST. ANNES HOSPITAL CORPORATION",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-01-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-01-01",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "total_base_encounter_cost": "313.68"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-01-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 4,
+      "encounter_month": "2026-01-01",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "total_base_encounter_cost": "401.39"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-01-01",
+      "organization_id": "fa09396a-2926-3b21-ad0c-9f6cabbce0eb",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "06cc2462-430f-3322-9c87-7e971125f510",
+      "organization_name": "EMERSON HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-02-01",
+      "organization_id": "121b0ad1-1beb-3caa-9271-3d3f726bb727",
+      "organization_name": "PATRIOT URGENT CARE PROFESSIONALS PC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "1e8b3677-a601-3afa-8a48-a978d873c271",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-02-01",
+      "organization_id": "36d328a2-68bb-3967-a9bf-00897a7c945f",
+      "organization_name": "HANNAH B G SHAW HOME",
+      "total_base_encounter_cost": "257.10"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-02-01",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "total_base_encounter_cost": "288.76"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-02-01",
+      "organization_id": "41e2a44c-477c-3511-96f9-12c476aa3b6a",
+      "organization_name": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "45ce6eff-535b-37e2-bed3-1946200aa03f",
+      "organization_name": "WORCESTER RECOVERY CENTER AND HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341",
+      "organization_name": "MELROSE INTERNAL MEDICINE ASSOC PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "92d919ab-8380-3fda-a5f1-838e69b819c1",
+      "organization_name": "ZANJABEE INTEGRATIVE MEDICINE AND PRIMARY CARE LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "b3f4de6b-901d-3856-ba81-35dc48a63d17",
+      "organization_name": "BLUEPRINT HEALTHCARE LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-02-01",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-02-01",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "d2284f74-b6da-3a15-9791-84cdf2db18fb",
+      "organization_name": "EAST FALMOUTH FAMILY PRACTICE PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 5,
+      "encounter_month": "2026-02-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "484.78"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "e68de1a0-767e-3466-b9a6-43948ee073d3",
+      "organization_name": "GOOD SHEPHERD COMMUNITY CARE",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 23,
+      "encounter_month": "2026-02-01",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "total_base_encounter_cost": "1967.65"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "f90ef475-defe-363d-a926-573b38f804a2",
+      "organization_name": "PRIMARY CARE FOR ADULTS PLLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-02-01",
+      "organization_id": "ff8a25dd-fd83-30fc-a1ee-66455ec0dd82",
+      "organization_name": "ROOT FAMILY MEDICINE PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "217cb6f6-e822-3831-9d9d-ffa104971042",
+      "organization_name": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-03-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "41e2a44c-477c-3511-96f9-12c476aa3b6a",
+      "organization_name": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "57e4e5fa-d68d-3caa-a5ad-37beb1b51207",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-03-01",
+      "organization_id": "67cade01-dcfe-37b7-8e2c-b712d9e6fbba",
+      "organization_name": "RUTLAND FAMILY HEALTH CENTER",
+      "total_base_encounter_cost": "273.60"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "72f50aa0-d8c9-34dc-ac58-c428323f3bcd",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "75846b1f-d0ec-3255-9bdd-d09eb0a9dd0d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "9d0e702d-50a0-3f4c-9126-0951d560fd4b",
+      "organization_name": "NEW ENGLAND REHABILITATION SERVICES OF CENTRAL MASSACHUSETTS INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-03-01",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "c709c5eb-ddd7-3778-84f7-0931a4d1c718",
+      "organization_name": "HEBREW SENIORLIFE AFFILIATED MEDICAL GROUP INC",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 5,
+      "encounter_month": "2026-03-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "541.81"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "d9b71ccf-6649-3555-9e99-44eac0af257f",
+      "organization_name": "SERENITY HILL NURSING CENTER",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-03-01",
+      "organization_id": "dae3ee01-f383-366e-9ad6-dc92963064ea",
+      "organization_name": "MERCY MEDICAL CTR",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-03-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "370.71"
+    },
+    {
+      "encounter_count": 11,
+      "encounter_month": "2026-03-01",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "total_base_encounter_cost": "941.05"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "f6a306cf-7bd6-35f4-a6b7-2d07d273914c",
+      "organization_name": "APPLE MEDICAL CLINIC MA INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "f8918a95-31e8-3ac4-8d12-29ca6080ebda",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL MILTON INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-03-01",
+      "organization_id": "fa09396a-2926-3b21-ad0c-9f6cabbce0eb",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-04-01",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "2f735290-1603-31b5-b561-7c8e0d413170",
+      "organization_name": "BL HEALTHCARE INC DELEWARE",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-04-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "411f14a5-de79-3e08-81d6-301270cc2275",
+      "organization_name": "RHEUMATOLOGY AND INTERNAL MEDICINE ASSOCIATES PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "42d4b607-f14d-370a-818e-40965685776c",
+      "organization_name": "TRINITY FAMILY MEDICINE",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "45ce6eff-535b-37e2-bed3-1946200aa03f",
+      "organization_name": "WORCESTER RECOVERY CENTER AND HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "4e880cb9-1ca0-3582-b8cf-8a59b0d2b878",
+      "organization_name": "BERKSHIRE INTERNAL MEDICINE LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "4ffa4412-1493-3beb-b8f0-6614dde953a4",
+      "organization_name": "SOUTHCOAST HOSPITAL GROUP  INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "51370692-6296-3150-8672-559fc73f964f",
+      "organization_name": "BRIGHAM & WOMENS HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "63b4f233-fb49-3b1e-a17c-2d572367b131",
+      "organization_name": "GERMAN CENTER FOR EXTENDED CARE",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "63cb4d95-04a9-3a35-b5d9-f89e0377a48d",
+      "organization_name": "STURDY MEMORIAL HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "69cb2157-b620-3c51-9c94-f516462d2d55",
+      "organization_name": "FAMILY PRACTICE GROUP PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "71472d9b-aa5c-3b49-a5c3-d0eee8859015",
+      "organization_name": "BOURNE FAMILY MEDICINE PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-04-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "9ce6072b-d039-3cde-8eaf-950211b8ae88",
+      "organization_name": "MIDDLETON FAMILY MEDICINE URGENT CARE  LLC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "aad05540-c9cb-3805-b3c4-f9b9d9b42b2e",
+      "organization_name": "RIVER'S EDGE PRIMARY CARE LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "bb3d48eb-0c30-34f4-8950-790fc984741b",
+      "organization_name": "SOUTH END COMMUNITY HEALTH CENTER INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "c5742266-625d-3824-9ed3-4b5c6bc3e296",
+      "organization_name": "SPECTRUM HEALTHCARE PARTNERS PA",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-04-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "c9aabcbd-d4e0-391f-8980-d0be6934ea82",
+      "organization_name": "VIGILANT FAMILY HEALTH CLINIC  INC.",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "d9b71ccf-6649-3555-9e99-44eac0af257f",
+      "organization_name": "SERENITY HILL NURSING CENTER",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-04-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-04-01",
+      "organization_id": "e6cc6043-299a-3581-8f6b-b3b5d62c46ae",
+      "organization_name": "CARING HEALTH CENTER  INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "organization_name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "06cc2462-430f-3322-9c87-7e971125f510",
+      "organization_name": "EMERSON HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "0fab3c4e-a028-39a6-b15a-be5a88b6aa2a",
+      "organization_name": "ENCOMPASS HEALTH REHAB HOSPITAL OF WESTERN MASS",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "11ba6a26-59b4-3728-a268-6dc9929962b4",
+      "organization_name": "COURTYARD NURSING CARE CENTER",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "45ce6eff-535b-37e2-bed3-1946200aa03f",
+      "organization_name": "WORCESTER RECOVERY CENTER AND HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "4c1a8ea6-b690-3c28-a02e-ebd82190ee65",
+      "organization_name": "SOUTH COVE COMMUNITY HEALTH CENTER  INC",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "4ffa4412-1493-3beb-b8f0-6614dde953a4",
+      "organization_name": "SOUTHCOAST HOSPITAL GROUP  INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "6aae7a31-90df-3455-ad8d-81f8cf2d21e8",
+      "organization_name": "BROCKTON HOSPITAL  INC.",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "72f50aa0-d8c9-34dc-ac58-c428323f3bcd",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-05-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "8e3ca57f-6f74-3d61-9803-ab1424290216",
+      "organization_name": "ACADEMY MANOR",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "9043e647-568d-3e87-9fc0-756a416392d3",
+      "organization_name": "INTERNAL MEDICINE PHYSICIANS OF THE NORTH SHORE",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "9d2a1656-0f4d-30d1-bc63-eb365a05529c",
+      "organization_name": "STEWARD GOOD SAMARITAN MEDICAL CENTER  INC.",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-05-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "313.68"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-05-01",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-05-01",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-05-01",
+      "organization_id": "d3085315-9893-34c7-8889-3a31dc17c2b0",
+      "organization_name": "WALPOLE MEDICAL CENTER  PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-05-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-05-01",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "0d9b0d22-585e-3fd8-ab02-26b5be7915d1",
+      "organization_name": "THE SHRINERS HOSPITAL FOR CHILDREN",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-06-01",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "440fa4b8-c731-3cf5-81d9-aa3f30a37b95",
+      "organization_name": "LAHEY HOSPITAL & MEDICAL CENTER  BURLINGTON",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "4eddfa13-f996-3048-9bbc-541b0a29038a",
+      "organization_name": "STEWARD ST ELIZABETHS MEDICAL CENTER OF BOSTON INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "51370692-6296-3150-8672-559fc73f964f",
+      "organization_name": "BRIGHAM & WOMENS HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "587f07bd-7d69-3291-9aea-abef74f30045",
+      "organization_name": "ROOTED WELLNESS LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "67cade01-dcfe-37b7-8e2c-b712d9e6fbba",
+      "organization_name": "RUTLAND FAMILY HEALTH CENTER",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-06-01",
+      "organization_id": "7cd7fc5c-3fa7-3b6e-b3c9-0dbaec2a3470",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "total_base_encounter_cost": "273.60"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "845fbd9b-2d1c-39a8-8261-28ae40e4fab2",
+      "organization_name": "MILFORD REGIONAL MEDICAL CENTER",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "9a20d707-68e4-32c0-b2b2-2f5d5c2012cd",
+      "organization_name": "CLARITY HEALTH & WELLNESS LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "9ce6072b-d039-3cde-8eaf-950211b8ae88",
+      "organization_name": "MIDDLETON FAMILY MEDICINE URGENT CARE  LLC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "a1a024f0-95e2-3db4-a771-e2f17c5da162",
+      "organization_name": "FAMILY AND COMMUNITY RESOURCES INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-06-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "b5e6f1bd-c744-3556-9775-5ff8399eea33",
+      "organization_name": "CONCORD INTERNAL MEDICINE ASSOCIATES  P.C.",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "bac9dc0c-cb0f-3fa6-aa12-819dd0fb922a",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "d3085315-9893-34c7-8889-3a31dc17c2b0",
+      "organization_name": "WALPOLE MEDICAL CENTER  PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "d613e441-68e8-3502-8adb-3f770a1276bf",
+      "organization_name": "PALMER FAMILY SERVICES LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-06-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-06-01",
+      "organization_id": "f00601d0-d49e-30ed-bc3e-314379f2103e",
+      "organization_name": "MELROSE FAMILY OPTICIANS LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "069b90f9-309b-35e4-b990-d1dbacb962cc",
+      "organization_name": "MONT MARIE REHABILITATION & HEALTHCARE CENTER",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "104079d4-560e-3eb8-9a48-d495835a3997",
+      "organization_name": "HYANNIS FAMILY MEDICAL CARE PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "15d4c950-4691-3996-b4c4-bf06bfb58ff7",
+      "organization_name": "HOLY FAMILY HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "2836d9ac-c6a6-39d1-8f13-fdf0fc8928f4",
+      "organization_name": "TEWKSBURY HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-07-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "370.71"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "3ff0f58b-7a1f-3334-9449-ff15f68b7d86",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "4f5e8f16-a31b-3071-8556-d7188ede313d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-07-01",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "6cf8a214-8d57-3267-85e5-7719e15cd63e",
+      "organization_name": "LEMUEL SHATTUCK HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "981338c4-287c-3621-bc45-8b0b9f1b8922",
+      "organization_name": "DR. HE'S PRIMARY CARE FOR ADULTS INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 6,
+      "encounter_month": "2026-07-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "513.30"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-07-01",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "total_base_encounter_cost": "273.60"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-07-01",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "c0a33465-d309-3d2a-932e-9d554a7cc19c",
+      "organization_name": "T MASSACHUSETTS  LLC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-07-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "cabc0f0d-dcca-34a2-bc6b-519ed1cc7f74",
+      "organization_name": "ACHIEVE WELLNESS  LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-07-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "df3f566c-97e5-31ed-b0fe-4b452666f736",
+      "organization_name": "CLASSIC HEALTHCARE MEDICAL GROUP LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-07-01",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "06cc2462-430f-3322-9c87-7e971125f510",
+      "organization_name": "EMERSON HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 4,
+      "encounter_month": "2026-08-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "456.26"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "25431f9a-00e4-36d8-9810-4125328eec50",
+      "organization_name": "THE GENERAL HOSPITAL CORPORATION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-08-01",
+      "organization_id": "3b021cb6-4745-3d9d-8436-230055f770bd",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL-NEEDHAM  INC.",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-08-01",
+      "organization_id": "3d5fbf38-c781-3e04-8c7e-5a402611b7d4",
+      "organization_name": "DAVIS SQUARE FAMILY PRACTICE",
+      "total_base_encounter_cost": "273.60"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "45ce6eff-535b-37e2-bed3-1946200aa03f",
+      "organization_name": "WORCESTER RECOVERY CENTER AND HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "4705a8fd-19cd-32c1-8b3e-34bcfe84d0bd",
+      "organization_name": "WELLNESS ON WHEELS PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "4f5e8f16-a31b-3071-8556-d7188ede313d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "5b0cd0a0-f277-3a66-bee6-d64b5be4a3f5",
+      "organization_name": "BERKSHIRE MEDICAL CENTER INC - 1",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "75f0d4cd-dbbb-3037-b6ad-2e99665728c7",
+      "organization_name": "HIGUCHI MEDICAL CARE  PLLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-08-01",
+      "organization_id": "845fbd9b-2d1c-39a8-8261-28ae40e4fab2",
+      "organization_name": "MILFORD REGIONAL MEDICAL CENTER",
+      "total_base_encounter_cost": "288.76"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341",
+      "organization_name": "MELROSE INTERNAL MEDICINE ASSOC PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "9d989fcf-4ad9-3972-ada3-f275d967781e",
+      "organization_name": "FALMOUTH HOSPITAL ASSOCIATION INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "a194e94a-dd16-347e-95ea-8d00052c14d1",
+      "organization_name": "BASS RIVER HEALTHCARE ASSOCIATES INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 5,
+      "encounter_month": "2026-08-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "427.75"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "ac0fde88-b0ad-3388-a4a8-b8fc2a4f4af2",
+      "organization_name": "NEW ENGLAND SINAI HOSPITAL",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-08-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "df3f566c-97e5-31ed-b0fe-4b452666f736",
+      "organization_name": "CLASSIC HEALTHCARE MEDICAL GROUP LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-08-01",
+      "organization_id": "fa09396a-2926-3b21-ad0c-9f6cabbce0eb",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "0be0e035-8dad-387e-bbdd-a5a469c4311f",
+      "organization_name": "PODIATRY HEALTHCARE P.C.",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-09-01",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "total_base_encounter_cost": "313.68"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "0ebe55cb-ce87-31fb-bced-cfe11130b290",
+      "organization_name": "MEDICAL CARE OF BOSTON MANAGEMENT CORPORATION",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "0fab3c4e-a028-39a6-b15a-be5a88b6aa2a",
+      "organization_name": "ENCOMPASS HEALTH REHAB HOSPITAL OF WESTERN MASS",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "25431f9a-00e4-36d8-9810-4125328eec50",
+      "organization_name": "THE GENERAL HOSPITAL CORPORATION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "2936ca90-6594-357d-be14-53fe0ab84dd1",
+      "organization_name": "KINGSBURY PRIMARY CARE PC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 3,
+      "encounter_month": "2026-09-01",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "3b021cb6-4745-3d9d-8436-230055f770bd",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL-NEEDHAM  INC.",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "440fa4b8-c731-3cf5-81d9-aa3f30a37b95",
+      "organization_name": "LAHEY HOSPITAL & MEDICAL CENTER  BURLINGTON",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "4e56c7ec-99e5-3023-8e4f-95ad18a03f06",
+      "organization_name": "UNITED MEDICAL CARE LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "4eddfa13-f996-3048-9bbc-541b0a29038a",
+      "organization_name": "STEWARD ST ELIZABETHS MEDICAL CENTER OF BOSTON INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "6aae7a31-90df-3455-ad8d-81f8cf2d21e8",
+      "organization_name": "BROCKTON HOSPITAL  INC.",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-09-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "9d989fcf-4ad9-3972-ada3-f275d967781e",
+      "organization_name": "FALMOUTH HOSPITAL ASSOCIATION INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 6,
+      "encounter_month": "2026-09-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "513.30"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "aade280a-3b90-3e48-9648-91109a964a63",
+      "organization_name": "AP MEDICAL LLC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "b03b624d-c939-3688-986d-9555b8009a3b",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "bac9dc0c-cb0f-3fa6-aa12-819dd0fb922a",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "c64c848c-0315-3115-87fa-80c360bb6a73",
+      "organization_name": "FENWAY COMMUNITY HEALTH CENTER  INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-09-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-09-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "e2a8b444-9b8f-36ff-84c4-05ee98589482",
+      "organization_name": "WHITLEY WELLNESS LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-09-01",
+      "organization_id": "e6cc6043-299a-3581-8f6b-b3b5d62c46ae",
+      "organization_name": "CARING HEALTH CENTER  INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "1faab3d1-2ae5-3110-8e5f-c65b92ca906d",
+      "organization_name": "FAIRVIEW HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "25431f9a-00e4-36d8-9810-4125328eec50",
+      "organization_name": "THE GENERAL HOSPITAL CORPORATION",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "2fbb592e-2154-3a4d-856e-467d7ba5bed7",
+      "organization_name": "FAIRVIEW HOSPITAL",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "6aae7a31-90df-3455-ad8d-81f8cf2d21e8",
+      "organization_name": "BROCKTON HOSPITAL  INC.",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "80646050-1c76-3046-bbc8-fd5f0b7c34e6",
+      "organization_name": "COMMUNITY HEALTH CONNECTIONS  INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "9203d0d2-ca7d-3421-9361-974402ffb561",
+      "organization_name": "HILLTOWN COMMUNITY HEALTH CENTERS INC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "9d0e702d-50a0-3f4c-9126-0951d560fd4b",
+      "organization_name": "NEW ENGLAND REHABILITATION SERVICES OF CENTRAL MASSACHUSETTS INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "9d989fcf-4ad9-3972-ada3-f275d967781e",
+      "organization_name": "FALMOUTH HOSPITAL ASSOCIATION INC",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "total_base_encounter_cost": "85.55"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-10-01",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "total_base_encounter_cost": "228.13"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "dae3ee01-f383-366e-9ad6-dc92963064ea",
+      "organization_name": "MERCY MEDICAL CTR",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "encounter_count": 2,
+      "encounter_month": "2026-10-01",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "df3f566c-97e5-31ed-b0fe-4b452666f736",
+      "organization_name": "CLASSIC HEALTHCARE MEDICAL GROUP LLC",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "encounter_count": 1,
+      "encounter_month": "2026-10-01",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "total_base_encounter_cost": "125.00"
+    }
+  ],
+  "02_class_cost_duration.sql": [
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 1427,
+      "encounter_class": "ambulatory",
+      "encounter_count": 1427,
+      "gender": "F",
+      "mean_base_encounter_cost": "108.77",
+      "mean_completed_duration_minutes": "71.64",
+      "total_base_encounter_cost": "155214.28"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 1019,
+      "encounter_class": "ambulatory",
+      "encounter_count": 1019,
+      "gender": "M",
+      "mean_base_encounter_cost": "104.80",
+      "mean_completed_duration_minutes": "86.75",
+      "total_base_encounter_cost": "106793.77"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 118,
+      "encounter_class": "emergency",
+      "encounter_count": 118,
+      "gender": "F",
+      "mean_base_encounter_cost": "140.73",
+      "mean_completed_duration_minutes": "524.90",
+      "total_base_encounter_cost": "16606.07"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 77,
+      "encounter_class": "emergency",
+      "encounter_count": 77,
+      "gender": "M",
+      "mean_base_encounter_cost": "139.35",
+      "mean_completed_duration_minutes": "905.15",
+      "total_base_encounter_cost": "10729.63"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 26,
+      "encounter_class": "home",
+      "encounter_count": 26,
+      "gender": "M",
+      "mean_base_encounter_cost": "128.53",
+      "mean_completed_duration_minutes": "15.00",
+      "total_base_encounter_cost": "3341.78"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 3,
+      "encounter_class": "hospice",
+      "encounter_count": 3,
+      "gender": "F",
+      "mean_base_encounter_cost": "137.53",
+      "mean_completed_duration_minutes": "29320.00",
+      "total_base_encounter_cost": "412.59"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 4,
+      "encounter_class": "hospice",
+      "encounter_count": 4,
+      "gender": "M",
+      "mean_base_encounter_cost": "137.53",
+      "mean_completed_duration_minutes": "30334.50",
+      "total_base_encounter_cost": "550.12"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 50,
+      "encounter_class": "inpatient",
+      "encounter_count": 50,
+      "gender": "F",
+      "mean_base_encounter_cost": "140.33",
+      "mean_completed_duration_minutes": "5791.08",
+      "total_base_encounter_cost": "7016.65"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 31,
+      "encounter_class": "inpatient",
+      "encounter_count": 31,
+      "gender": "M",
+      "mean_base_encounter_cost": "131.09",
+      "mean_completed_duration_minutes": "5732.02",
+      "total_base_encounter_cost": "4063.82"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 642,
+      "encounter_class": "outpatient",
+      "encounter_count": 642,
+      "gender": "F",
+      "mean_base_encounter_cost": "134.76",
+      "mean_completed_duration_minutes": "36.71",
+      "total_base_encounter_cost": "86517.72"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 213,
+      "encounter_class": "outpatient",
+      "encounter_count": 213,
+      "gender": "M",
+      "mean_base_encounter_cost": "100.28",
+      "mean_completed_duration_minutes": "46.81",
+      "total_base_encounter_cost": "21358.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 7,
+      "encounter_class": "snf",
+      "encounter_count": 7,
+      "gender": "F",
+      "mean_base_encounter_cost": "110.92",
+      "mean_completed_duration_minutes": "26757.86",
+      "total_base_encounter_cost": "776.44"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 4,
+      "encounter_class": "snf",
+      "encounter_count": 4,
+      "gender": "M",
+      "mean_base_encounter_cost": "110.92",
+      "mean_completed_duration_minutes": "37455.00",
+      "total_base_encounter_cost": "443.68"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 37,
+      "encounter_class": "urgentcare",
+      "encounter_count": 37,
+      "gender": "F",
+      "mean_base_encounter_cost": "142.58",
+      "mean_completed_duration_minutes": "36.98",
+      "total_base_encounter_cost": "5275.46"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 135,
+      "encounter_class": "urgentcare",
+      "encounter_count": 135,
+      "gender": "M",
+      "mean_base_encounter_cost": "142.58",
+      "mean_completed_duration_minutes": "34.17",
+      "total_base_encounter_cost": "19248.30"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 4,
+      "encounter_class": "virtual",
+      "encounter_count": 4,
+      "gender": "F",
+      "mean_base_encounter_cost": "112.50",
+      "mean_completed_duration_minutes": "43.28",
+      "total_base_encounter_cost": "450.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "completed_duration_count": 23,
+      "encounter_class": "virtual",
+      "encounter_count": 23,
+      "gender": "M",
+      "mean_base_encounter_cost": "75.00",
+      "mean_completed_duration_minutes": "16.96",
+      "total_base_encounter_cost": "1725.00"
+    },
+    {
+      "after_death_encounter_count": 5,
+      "completed_duration_count": 659,
+      "encounter_class": "wellness",
+      "encounter_count": 659,
+      "gender": "F",
+      "mean_base_encounter_cost": "136.80",
+      "mean_completed_duration_minutes": "37.87",
+      "total_base_encounter_cost": "90151.20"
+    },
+    {
+      "after_death_encounter_count": 5,
+      "completed_duration_count": 580,
+      "encounter_class": "wellness",
+      "encounter_count": 580,
+      "gender": "M",
+      "mean_base_encounter_cost": "136.71",
+      "mean_completed_duration_minutes": "154.52",
+      "total_base_encounter_cost": "79289.28"
+    }
+  ],
+  "03_patient_cost_ranking.sql": [
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "01bde980-bf89-3138-8912-7360dff33247",
+      "organization_name": "LE & CHANG FAMILY URGENT CARE PC",
+      "patient_id": "337f0745-95ef-af89-6f88-e00fe0e29b6d",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "0334ad53-5d57-384e-a411-63b075139c06",
+      "organization_name": "SACHEM CENTER FOR HEALTH & REHABILITATION",
+      "patient_id": "4bfbd4ee-8869-b526-ecd0-f889f83e0d7c",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "04b252db-4231-3cb5-963d-6f096fb4b97c",
+      "organization_name": "DEDHAM MEDICAL ASSOCIATES URGENT CARE CENTER LLC",
+      "patient_id": "97dec775-c4a9-6bb3-f645-63542e24ad07",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "organization_name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "patient_id": "4bfbd4ee-8869-b526-ecd0-f889f83e0d7c",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "organization_name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "patient_id": "1d670d3c-f290-52f4-9409-aaffd1eb59f5",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "organization_name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "patient_id": "34dd4106-4635-e94b-c4b1-640b0ea3c80d",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "organization_name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "patient_id": "96cbbb7a-3996-8d07-80f3-f9dadd3cfec7",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "0592d4e5-a0fb-3143-83cd-8e5a6b066a96",
+      "organization_name": "SOUTH SHORE PRIMARY AND URGENT CARE LLC",
+      "patient_id": "be9df765-800a-5061-e0ff-34f9d0f79a95",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "05fcf001-ab24-3d7d-85f7-f64942d82738",
+      "organization_name": "ENCOMPASS HEALTH BRAINTREE HOSPITAL OF BRAINTREE",
+      "patient_id": "302b2f8f-6bb2-b242-d64d-ad27d469979f",
+      "total_base_encounter_cost": "973.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "05fcf001-ab24-3d7d-85f7-f64942d82738",
+      "organization_name": "ENCOMPASS HEALTH BRAINTREE HOSPITAL OF BRAINTREE",
+      "patient_id": "0f24196d-4714-8a74-e3f7-19010527f7bb",
+      "total_base_encounter_cost": "87.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "06376cbe-4880-384b-b459-7ce3eef36ced",
+      "organization_name": "HEALTHFIRST FAMILY CARE CENTER INC",
+      "patient_id": "574b44d2-2cda-01bd-6c1e-c5f80869b83e",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "F",
+      "organization_id": "069b90f9-309b-35e4-b990-d1dbacb962cc",
+      "organization_name": "MONT MARIE REHABILITATION & HEALTHCARE CENTER",
+      "patient_id": "7fc5a38e-c3da-07c2-2015-d9802d305f0a",
+      "total_base_encounter_cost": "1075.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "069b90f9-309b-35e4-b990-d1dbacb962cc",
+      "organization_name": "MONT MARIE REHABILITATION & HEALTHCARE CENTER",
+      "patient_id": "0c1b260c-7f32-fdd5-15dd-1160caf24c2b",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 45,
+      "gender": "F",
+      "organization_id": "06cc2462-430f-3322-9c87-7e971125f510",
+      "organization_name": "EMERSON HOSPITAL",
+      "patient_id": "1c51694e-3b0d-eb59-c08c-62414aeba810",
+      "total_base_encounter_cost": "5902.83"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 9,
+      "gender": "F",
+      "organization_id": "06f1d816-dd54-3409-bd94-8dc2745f807c",
+      "organization_name": "ELARA CARING",
+      "patient_id": "d90eef0c-f760-8eca-3edc-e289e9b1ff52",
+      "total_base_encounter_cost": "1315.62"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "F",
+      "organization_id": "0be0e035-8dad-387e-bbdd-a5a469c4311f",
+      "organization_name": "PODIATRY HEALTHCARE P.C.",
+      "patient_id": "0f5801b2-5a83-6af7-c532-d96b5b8af729",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "0caa0116-ef9a-3d4c-bcff-9c405a9d2bda",
+      "organization_name": "TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC",
+      "patient_id": "51bda7a1-3926-7bdb-b251-d602cf6ed79e",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 6,
+      "gender": "M",
+      "organization_id": "0caa0116-ef9a-3d4c-bcff-9c405a9d2bda",
+      "organization_name": "TRANQUILITY HEALTH AND WELLNESS PROFESSIONALS LLC",
+      "patient_id": "6c669866-7041-1992-2938-40ff2a4520f7",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 74,
+      "gender": "F",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "patient_id": "f20d33c2-0ef0-d1a8-d646-5a0b029097b1",
+      "total_base_encounter_cost": "9866.56"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 38,
+      "gender": "F",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "patient_id": "7552a042-626c-d9fa-ccc1-523d94adc321",
+      "total_base_encounter_cost": "4794.31"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 16,
+      "gender": "F",
+      "organization_id": "0d1570ab-371c-3898-9397-95905d8c5166",
+      "organization_name": "TUFTS MEDICAL CENTER  INC",
+      "patient_id": "3a58586c-0394-ac00-30cd-00ca8708ca39",
+      "total_base_encounter_cost": "1425.83"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "M",
+      "organization_id": "0d9b0d22-585e-3fd8-ab02-26b5be7915d1",
+      "organization_name": "THE SHRINERS HOSPITAL FOR CHILDREN",
+      "patient_id": "0c1b260c-7f32-fdd5-15dd-1160caf24c2b",
+      "total_base_encounter_cost": "1399.47"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "0d9b0d22-585e-3fd8-ab02-26b5be7915d1",
+      "organization_name": "THE SHRINERS HOSPITAL FOR CHILDREN",
+      "patient_id": "ef74fec9-541e-fab6-90f5-540f1e951194",
+      "total_base_encounter_cost": "598.85"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "0ebe55cb-ce87-31fb-bced-cfe11130b290",
+      "organization_name": "MEDICAL CARE OF BOSTON MANAGEMENT CORPORATION",
+      "patient_id": "4ecd0e49-cbdb-31b8-06ae-258290d6c788",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 21,
+      "gender": "F",
+      "organization_id": "0fab3c4e-a028-39a6-b15a-be5a88b6aa2a",
+      "organization_name": "ENCOMPASS HEALTH REHAB HOSPITAL OF WESTERN MASS",
+      "patient_id": "166840bf-b4f9-b8f0-d1ab-010f8cba3f31",
+      "total_base_encounter_cost": "2709.03"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 25,
+      "gender": "F",
+      "organization_id": "0fab3c4e-a028-39a6-b15a-be5a88b6aa2a",
+      "organization_name": "ENCOMPASS HEALTH REHAB HOSPITAL OF WESTERN MASS",
+      "patient_id": "3f0c90c7-2489-1306-ff69-868509c56635",
+      "total_base_encounter_cost": "2309.84"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "0fab3c4e-a028-39a6-b15a-be5a88b6aa2a",
+      "organization_name": "ENCOMPASS HEALTH REHAB HOSPITAL OF WESTERN MASS",
+      "patient_id": "ea20ca42-d23e-df84-54aa-4e011c777025",
+      "total_base_encounter_cost": "1316.08"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "104079d4-560e-3eb8-9a48-d495835a3997",
+      "organization_name": "HYANNIS FAMILY MEDICAL CARE PC",
+      "patient_id": "1d1330ae-1be0-09c5-040e-dc59176bf0d5",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "10ffe7b1-2f94-3f12-9288-679da05a1ec9",
+      "organization_name": "WESTFORD INTERNAL MEDICINE PC",
+      "patient_id": "1c51694e-3b0d-eb59-c08c-62414aeba810",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "F",
+      "organization_id": "11ba6a26-59b4-3728-a268-6dc9929962b4",
+      "organization_name": "COURTYARD NURSING CARE CENTER",
+      "patient_id": "73982c5e-bf00-2a88-6a08-26a3030898c8",
+      "total_base_encounter_cost": "1169.44"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "121b0ad1-1beb-3caa-9271-3d3f726bb727",
+      "organization_name": "PATRIOT URGENT CARE PROFESSIONALS PC",
+      "patient_id": "504af6a2-451e-d45e-cbc9-c8d7e3a34f2f",
+      "total_base_encounter_cost": "712.90"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "121b0ad1-1beb-3caa-9271-3d3f726bb727",
+      "organization_name": "PATRIOT URGENT CARE PROFESSIONALS PC",
+      "patient_id": "b76d5c14-f629-cf57-5d6d-93fb3ab63dce",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "15d4c950-4691-3996-b4c4-bf06bfb58ff7",
+      "organization_name": "HOLY FAMILY HOSPITAL",
+      "patient_id": "4091b9f5-1779-c891-ea3d-0ef10828bcbd",
+      "total_base_encounter_cost": "1112.15"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 50,
+      "gender": "F",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "patient_id": "73982c5e-bf00-2a88-6a08-26a3030898c8",
+      "total_base_encounter_cost": "6501.67"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "patient_id": "815ff645-c396-834b-d0ee-0620a11710cf",
+      "total_base_encounter_cost": "1055.11"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "18061fd5-fda8-3e2d-87f0-0f3c87211bcc",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "patient_id": "5558c6b0-d8ba-1121-802b-45b77a0b2215",
+      "total_base_encounter_cost": "998.08"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "1853aeef-5897-326a-80d6-aa4b0459eb6d",
+      "organization_name": "BARRINGTON URGENT CARE PC",
+      "patient_id": "254685ad-4f09-a8bf-bca9-85fafdfcf4c1",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "1853aeef-5897-326a-80d6-aa4b0459eb6d",
+      "organization_name": "BARRINGTON URGENT CARE PC",
+      "patient_id": "b3d9fe5d-04e1-dc3e-ceef-0719f236eff6",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 76,
+      "gender": "F",
+      "organization_id": "18a96051-91f4-3cba-af96-056ea14dfee0",
+      "organization_name": "ANNA JAQUES HOSPITAL SUBACUTE UNIT",
+      "patient_id": "d90eef0c-f760-8eca-3edc-e289e9b1ff52",
+      "total_base_encounter_cost": "7364.45"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "F",
+      "organization_id": "18b1bb7e-2f93-3253-a7ae-d19c13ffeaa1",
+      "organization_name": "GARDEN STATE HEALTHCARE ASSOCIATES LLC",
+      "patient_id": "d90eef0c-f760-8eca-3edc-e289e9b1ff52",
+      "total_base_encounter_cost": "2325.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "19f958ef-57cf-33c1-b068-14b32a980813",
+      "organization_name": "DRACUT FAMILY HEALTHCARE",
+      "patient_id": "2b6ff529-5434-6e3f-f7bb-2135c44dce07",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "1ddd51d1-7297-3c3b-bad5-98aecd5e4a79",
+      "organization_name": "BAYADA HOME HEALTH CARE  INC",
+      "patient_id": "9e4e42fd-f967-3b5a-5134-8402b1f12b6c",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "1ddd51d1-7297-3c3b-bad5-98aecd5e4a79",
+      "organization_name": "BAYADA HOME HEALTH CARE  INC",
+      "patient_id": "cc63c2f1-1db0-28cb-0324-8be7310ddadd",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "1de7e7d9-9a7a-3a3f-bf4c-b4de450711f2",
+      "organization_name": "CIRCLE HEALTH URGENT CARE LLC",
+      "patient_id": "93547944-a253-d0bb-fffe-68a8adee95da",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "1e11392b-1278-3e70-93cd-f396cbd0c265",
+      "organization_name": "VHS ACQUISITION SUBSIDIARY NUMBER 9  INC.",
+      "patient_id": "34c7949d-7d70-2d32-dbe4-129496a384ea",
+      "total_base_encounter_cost": "1568.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "1e8b3677-a601-3afa-8a48-a978d873c271",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "patient_id": "3a58586c-0394-ac00-30cd-00ca8708ca39",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 27,
+      "gender": "M",
+      "organization_id": "1faab3d1-2ae5-3110-8e5f-c65b92ca906d",
+      "organization_name": "FAIRVIEW HOSPITAL",
+      "patient_id": "492dfa32-d7b8-faf8-c7d9-ba12d95f82cd",
+      "total_base_encounter_cost": "2484.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "1faab3d1-2ae5-3110-8e5f-c65b92ca906d",
+      "organization_name": "FAIRVIEW HOSPITAL",
+      "patient_id": "141a1044-5626-4d31-2f1b-eee5da610008",
+      "total_base_encounter_cost": "855.50"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 20,
+      "gender": "F",
+      "organization_id": "217cb6f6-e822-3831-9d9d-ffa104971042",
+      "organization_name": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN",
+      "patient_id": "e4f07ffe-9732-4495-2876-3829e3677829",
+      "total_base_encounter_cost": "2395.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "217cb6f6-e822-3831-9d9d-ffa104971042",
+      "organization_name": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN",
+      "patient_id": "9e4e42fd-f967-3b5a-5134-8402b1f12b6c",
+      "total_base_encounter_cost": "1283.25"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "217cb6f6-e822-3831-9d9d-ffa104971042",
+      "organization_name": "ENCOMPASS HEALTH REHABILITATION HOSP OF NEW ENGLAN",
+      "patient_id": "cc63c2f1-1db0-28cb-0324-8be7310ddadd",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 20,
+      "gender": "F",
+      "organization_id": "25431f9a-00e4-36d8-9810-4125328eec50",
+      "organization_name": "THE GENERAL HOSPITAL CORPORATION",
+      "patient_id": "279ca2a4-c2d9-4045-83de-f604ed069fe8",
+      "total_base_encounter_cost": "2509.42"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 1,
+      "encounter_count": 18,
+      "gender": "M",
+      "organization_id": "25c85bcc-7e25-36bc-89e8-08e0d473db23",
+      "organization_name": "A&A HEALTHCARE LLC",
+      "patient_id": "10bb8914-0338-90ea-87ff-9231ff231563",
+      "total_base_encounter_cost": "2462.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "25c85bcc-7e25-36bc-89e8-08e0d473db23",
+      "organization_name": "A&A HEALTHCARE LLC",
+      "patient_id": "0f24196d-4714-8a74-e3f7-19010527f7bb",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 78,
+      "gender": "M",
+      "organization_id": "2836d9ac-c6a6-39d1-8f13-fdf0fc8928f4",
+      "organization_name": "TEWKSBURY HOSPITAL",
+      "patient_id": "2b6ff529-5434-6e3f-f7bb-2135c44dce07",
+      "total_base_encounter_cost": "10779.06"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 85,
+      "gender": "F",
+      "organization_id": "2836d9ac-c6a6-39d1-8f13-fdf0fc8928f4",
+      "organization_name": "TEWKSBURY HOSPITAL",
+      "patient_id": "412924da-140d-9d54-d207-5716147fffa1",
+      "total_base_encounter_cost": "7976.27"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "2836d9ac-c6a6-39d1-8f13-fdf0fc8928f4",
+      "organization_name": "TEWKSBURY HOSPITAL",
+      "patient_id": "a67f6014-54d1-b630-8d51-954d2d26bd42",
+      "total_base_encounter_cost": "1254.73"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 18,
+      "gender": "M",
+      "organization_id": "2936ca90-6594-357d-be14-53fe0ab84dd1",
+      "organization_name": "KINGSBURY PRIMARY CARE PC",
+      "patient_id": "4bfbd4ee-8869-b526-ecd0-f889f83e0d7c",
+      "total_base_encounter_cost": "2462.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "2987ddf5-7ff2-3e4a-9e25-d654a10313fd",
+      "organization_name": "THOMAS UPHAM HOUSE",
+      "patient_id": "34c7949d-7d70-2d32-dbe4-129496a384ea",
+      "total_base_encounter_cost": "233.89"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 4,
+      "gender": "M",
+      "organization_id": "2befa435-3070-3350-a15c-e43ac1e84b24",
+      "organization_name": "HOLYOKE VISITING NURSE ASSOC & HOSPICE LIFE CARE",
+      "patient_id": "f75ba0c0-3571-3d63-e40b-fbd8571ce025",
+      "total_base_encounter_cost": "576.07"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "2ca615f3-87f7-3283-a447-d919a883b676",
+      "organization_name": "HANOVER FAMILY HEALTH & URGENT CARE PC",
+      "patient_id": "4ecd0e49-cbdb-31b8-06ae-258290d6c788",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "2ca615f3-87f7-3283-a447-d919a883b676",
+      "organization_name": "HANOVER FAMILY HEALTH & URGENT CARE PC",
+      "patient_id": "f5d96290-3260-c984-2a87-3b03dfd52a9d",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 4,
+      "gender": "M",
+      "organization_id": "2cf06ddc-4c55-3c91-98f1-fb0188079c27",
+      "organization_name": "MILFORD CENTER",
+      "patient_id": "88deb12c-4d82-d1bc-6298-7cee4e3c3d0d",
+      "total_base_encounter_cost": "584.72"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "2cf06ddc-4c55-3c91-98f1-fb0188079c27",
+      "organization_name": "MILFORD CENTER",
+      "patient_id": "2f3c8454-b3b8-bab6-0b8a-7c2da8723a62",
+      "total_base_encounter_cost": "233.89"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "2e73956a-942f-36f3-b88c-f88e782e578f",
+      "organization_name": "COMPASSUS - SOUTHERN MASSACHUSETTS",
+      "patient_id": "412924da-140d-9d54-d207-5716147fffa1",
+      "total_base_encounter_cost": "137.53"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "2f735290-1603-31b5-b561-7c8e0d413170",
+      "organization_name": "BL HEALTHCARE INC DELEWARE",
+      "patient_id": "96273e26-32fc-3db7-aacb-bb44801d336e",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 19,
+      "gender": "M",
+      "organization_id": "2fbb592e-2154-3a4d-856e-467d7ba5bed7",
+      "organization_name": "FAIRVIEW HOSPITAL",
+      "patient_id": "141a1044-5626-4d31-2f1b-eee5da610008",
+      "total_base_encounter_cost": "2599.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 6,
+      "gender": "M",
+      "organization_id": "328f813e-4de8-3ec2-a113-43f3ddfb0b2a",
+      "organization_name": "DILIGENCEHEALTHCARE",
+      "patient_id": "f5d96290-3260-c984-2a87-3b03dfd52a9d",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 66,
+      "gender": "F",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "patient_id": "16f7e7d8-91f7-81f6-505f-5f94988e8437",
+      "total_base_encounter_cost": "8440.77"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 26,
+      "gender": "M",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "patient_id": "b177c33a-b882-ad97-1865-1803f643116a",
+      "total_base_encounter_cost": "2737.57"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 24,
+      "gender": "F",
+      "organization_id": "352f2e3b-0708-3eb4-9f7e-e73a685bf379",
+      "organization_name": "MARLBOROUGH HOSPITAL CORP",
+      "patient_id": "091a4b71-31ee-8d39-c0a6-c021b3951aed",
+      "total_base_encounter_cost": "2623.50"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "36d328a2-68bb-3967-a9bf-00897a7c945f",
+      "organization_name": "HANNAH B G SHAW HOME",
+      "patient_id": "51bda7a1-3926-7bdb-b251-d602cf6ed79e",
+      "total_base_encounter_cost": "403.28"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "36d328a2-68bb-3967-a9bf-00897a7c945f",
+      "organization_name": "HANNAH B G SHAW HOME",
+      "patient_id": "6c669866-7041-1992-2938-40ff2a4520f7",
+      "total_base_encounter_cost": "380.07"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "37111f41-8bc5-35d3-9cd9-5b447a11ffd1",
+      "organization_name": "NEVINS NURSING & REHABILITATION CENTER",
+      "patient_id": "4091b9f5-1779-c891-ea3d-0ef10828bcbd",
+      "total_base_encounter_cost": "87.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 29,
+      "gender": "F",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "patient_id": "37cd4685-45ad-8602-7fff-2b04af9bc008",
+      "total_base_encounter_cost": "3282.97"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 22,
+      "gender": "F",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "patient_id": "472230dc-418a-5d70-da36-9e9e320dcaec",
+      "total_base_encounter_cost": "2737.55"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 23,
+      "gender": "M",
+      "organization_id": "38508743-50d1-3429-8fe2-37e42ddaf20e",
+      "organization_name": "BAYSTATE FRANKLIN MEDICAL CENTER",
+      "patient_id": "3becd134-79d8-dc95-1d60-a9255e9e210b",
+      "total_base_encounter_cost": "2431.09"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "389323ef-b127-3a06-a22d-e24aef033e5d",
+      "organization_name": "GREATER BOSTON INTERNAL MEDICINE PC",
+      "patient_id": "d5d05a24-dcb7-6e73-aa1f-102d511fb290",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 31,
+      "gender": "F",
+      "organization_id": "3b021cb6-4745-3d9d-8436-230055f770bd",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL-NEEDHAM  INC.",
+      "patient_id": "bae49511-dd8c-d6df-e7be-b77c768bedcc",
+      "total_base_encounter_cost": "3621.56"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "M",
+      "organization_id": "3d5fbf38-c781-3e04-8c7e-5a402611b7d4",
+      "organization_name": "DAVIS SQUARE FAMILY PRACTICE",
+      "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+      "total_base_encounter_cost": "2052.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "3d5fbf38-c781-3e04-8c7e-5a402611b7d4",
+      "organization_name": "DAVIS SQUARE FAMILY PRACTICE",
+      "patient_id": "5558c6b0-d8ba-1121-802b-45b77a0b2215",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 3,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "3d5fbf38-c781-3e04-8c7e-5a402611b7d4",
+      "organization_name": "DAVIS SQUARE FAMILY PRACTICE",
+      "patient_id": "65cc56ef-1ffc-bfac-aa6f-fe828e6da128",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83",
+      "organization_name": "HALLMARK HEALTH URGENT CARE PHYSICIANS LLC",
+      "patient_id": "068177c1-8d2f-d13f-6a1d-227d04383923",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83",
+      "organization_name": "HALLMARK HEALTH URGENT CARE PHYSICIANS LLC",
+      "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "3e97ce4f-3ad7-3cea-883f-e2bb4ca89d83",
+      "organization_name": "HALLMARK HEALTH URGENT CARE PHYSICIANS LLC",
+      "patient_id": "c0f85a14-440d-79b8-1a24-9792cf230f87",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "3f12ebb4-e03c-3453-88d2-4fc9682383df",
+      "organization_name": "NEW BEDFORD INTERNAL MEDICINE & GERIATRICS  LLC",
+      "patient_id": "38ff4835-fbc3-9099-7614-4f1499549dfe",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "3ff0f58b-7a1f-3334-9449-ff15f68b7d86",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH INC",
+      "patient_id": "ad7717a7-c19a-ec34-0d65-121bc7b9335b",
+      "total_base_encounter_cost": "1254.73"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 6,
+      "gender": "M",
+      "organization_id": "3ff0f58b-7a1f-3334-9449-ff15f68b7d86",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH INC",
+      "patient_id": "1d670d3c-f290-52f4-9409-aaffd1eb59f5",
+      "total_base_encounter_cost": "513.30"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "411f14a5-de79-3e08-81d6-301270cc2275",
+      "organization_name": "RHEUMATOLOGY AND INTERNAL MEDICINE ASSOCIATES PC",
+      "patient_id": "2b9f45d6-b742-8a68-3a22-b9ff8df93521",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 57,
+      "gender": "F",
+      "organization_id": "41e2a44c-477c-3511-96f9-12c476aa3b6a",
+      "organization_name": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER",
+      "patient_id": "7c87af7a-02a0-d387-f6cd-9222e0559b77",
+      "total_base_encounter_cost": "7330.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 35,
+      "gender": "F",
+      "organization_id": "41e2a44c-477c-3511-96f9-12c476aa3b6a",
+      "organization_name": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER",
+      "patient_id": "068177c1-8d2f-d13f-6a1d-227d04383923",
+      "total_base_encounter_cost": "4705.15"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 33,
+      "gender": "F",
+      "organization_id": "41e2a44c-477c-3511-96f9-12c476aa3b6a",
+      "organization_name": "DR SOLOMON CARTER FULLER MENTAL HEALTH CENTER",
+      "patient_id": "2d2b5b8c-4a13-4ca9-c867-64c8dbed0471",
+      "total_base_encounter_cost": "4477.02"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "41f66e18-8eb7-32f2-9371-7df5bf2b8d21",
+      "organization_name": "AMBULATORY EMPLOYEE INDUSTRIAL OCCUPATIONAL AND URGENT HEALTHCARE",
+      "patient_id": "3becd134-79d8-dc95-1d60-a9255e9e210b",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "42c13743-f36f-370a-a5ca-3e3c9795e02d",
+      "organization_name": "SENIOR RESIDENTIAL CARE - KINGSTON  INC.",
+      "patient_id": "ad7717a7-c19a-ec34-0d65-121bc7b9335b",
+      "total_base_encounter_cost": "110.92"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "42d4b607-f14d-370a-818e-40965685776c",
+      "organization_name": "TRINITY FAMILY MEDICINE",
+      "patient_id": "765b0c56-0d24-6ccc-57ca-ec77b23b8f20",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "43e22208-dae0-3196-b30b-17b3c50679c2",
+      "organization_name": "GREATER LAWRENCE FAMILY HEALTH CENTER INC",
+      "patient_id": "4091b9f5-1779-c891-ea3d-0ef10828bcbd",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 36,
+      "gender": "F",
+      "organization_id": "440fa4b8-c731-3cf5-81d9-aa3f30a37b95",
+      "organization_name": "LAHEY HOSPITAL & MEDICAL CENTER  BURLINGTON",
+      "patient_id": "0f5801b2-5a83-6af7-c532-d96b5b8af729",
+      "total_base_encounter_cost": "4454.28"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 9,
+      "gender": "M",
+      "organization_id": "440fa4b8-c731-3cf5-81d9-aa3f30a37b95",
+      "organization_name": "LAHEY HOSPITAL & MEDICAL CENTER  BURLINGTON",
+      "patient_id": "bd9dfdd1-aebf-018a-774f-e531d29678e5",
+      "total_base_encounter_cost": "769.95"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 57,
+      "gender": "F",
+      "organization_id": "45ce6eff-535b-37e2-bed3-1946200aa03f",
+      "organization_name": "WORCESTER RECOVERY CENTER AND HOSPITAL",
+      "patient_id": "24063415-797f-9c67-c94c-067c97345275",
+      "total_base_encounter_cost": "7396.47"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "M",
+      "organization_id": "46375470-1e20-3ddc-8dc5-010ba53826b6",
+      "organization_name": "BAYSTATE WING HOSPITAL CORPORATION",
+      "patient_id": "868f2c18-1210-e4f6-d471-4b0b2e370225",
+      "total_base_encounter_cost": "1226.21"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "469171e3-f6ec-3258-8e16-7038f6a439c0",
+      "organization_name": "COUNTRYSIDE HEALTH CARE OF MILFORD",
+      "patient_id": "ca4b7b2c-21a2-ec9e-5b86-d9fad9d45de0",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "4705a8fd-19cd-32c1-8b3e-34bcfe84d0bd",
+      "organization_name": "WELLNESS ON WHEELS PC",
+      "patient_id": "4b286419-9530-1f2f-b9f9-638a40f29024",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "4887dc20-9ef6-3cc2-9c56-858388049a50",
+      "organization_name": "ELIOT CENTER FOR HEALTH & REHABILITATION",
+      "patient_id": "302b2f8f-6bb2-b242-d64d-ad27d469979f",
+      "total_base_encounter_cost": "233.89"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "F",
+      "organization_id": "48a07866-e8d7-3268-aa3c-ca3237c8e6f3",
+      "organization_name": "BOSTON PAIN CLINIC & PRIMARY CARE PC",
+      "patient_id": "97dec775-c4a9-6bb3-f645-63542e24ad07",
+      "total_base_encounter_cost": "1094.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "48a6d3ab-50ef-349e-8945-2558a78f378e",
+      "organization_name": "SAINT ANNE'S HOSPITAL",
+      "patient_id": "254685ad-4f09-a8bf-bca9-85fafdfcf4c1",
+      "total_base_encounter_cost": "1140.66"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "M",
+      "organization_id": "497f39dd-280e-3d58-af5b-c5e3a3a09b10",
+      "organization_name": "CAPE COD HOSPITAL INC",
+      "patient_id": "34dd4106-4635-e94b-c4b1-640b0ea3c80d",
+      "total_base_encounter_cost": "1454.35"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "4c1a8ea6-b690-3c28-a02e-ebd82190ee65",
+      "organization_name": "SOUTH COVE COMMUNITY HEALTH CENTER  INC",
+      "patient_id": "f20d33c2-0ef0-d1a8-d646-5a0b029097b1",
+      "total_base_encounter_cost": "672.43"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "4c1a8ea6-b690-3c28-a02e-ebd82190ee65",
+      "organization_name": "SOUTH COVE COMMUNITY HEALTH CENTER  INC",
+      "patient_id": "068177c1-8d2f-d13f-6a1d-227d04383923",
+      "total_base_encounter_cost": "438.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "4c1a8ea6-b690-3c28-a02e-ebd82190ee65",
+      "organization_name": "SOUTH COVE COMMUNITY HEALTH CENTER  INC",
+      "patient_id": "7c87af7a-02a0-d387-f6cd-9222e0559b77",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "4e3c60e6-dbed-32c3-9b03-767d7fbc82b0",
+      "organization_name": "LEEDS MA SNF LLC",
+      "patient_id": "472230dc-418a-5d70-da36-9e9e320dcaec",
+      "total_base_encounter_cost": "110.92"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "4e56c7ec-99e5-3023-8e4f-95ad18a03f06",
+      "organization_name": "UNITED MEDICAL CARE LLC",
+      "patient_id": "ad7717a7-c19a-ec34-0d65-121bc7b9335b",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "4e880cb9-1ca0-3582-b8cf-8a59b0d2b878",
+      "organization_name": "BERKSHIRE INTERNAL MEDICINE LLC",
+      "patient_id": "7dd14aa8-7b82-4f0f-41a6-462265709b20",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "4eddfa13-f996-3048-9bbc-541b0a29038a",
+      "organization_name": "STEWARD ST ELIZABETHS MEDICAL CENTER OF BOSTON INC",
+      "patient_id": "504af6a2-451e-d45e-cbc9-c8d7e3a34f2f",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "4eddfa13-f996-3048-9bbc-541b0a29038a",
+      "organization_name": "STEWARD ST ELIZABETHS MEDICAL CENTER OF BOSTON INC",
+      "patient_id": "35888667-7e81-9343-2db6-3cfa9fa4e01b",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 32,
+      "gender": "M",
+      "organization_id": "4f5e8f16-a31b-3071-8556-d7188ede313d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "patient_id": "8034b960-0ebd-4e25-e008-d3f60d1b51fe",
+      "total_base_encounter_cost": "2919.49"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 20,
+      "gender": "F",
+      "organization_id": "4f5e8f16-a31b-3071-8556-d7188ede313d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "patient_id": "3f1cdc02-cefc-7d35-e532-d1db16745688",
+      "total_base_encounter_cost": "2398.96"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 8,
+      "gender": "M",
+      "organization_id": "4f5e8f16-a31b-3071-8556-d7188ede313d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "patient_id": "f75ba0c0-3571-3d63-e40b-fbd8571ce025",
+      "total_base_encounter_cost": "684.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 56,
+      "gender": "F",
+      "organization_id": "4ffa4412-1493-3beb-b8f0-6614dde953a4",
+      "organization_name": "SOUTHCOAST HOSPITAL GROUP  INC",
+      "patient_id": "be9df765-800a-5061-e0ff-34f9d0f79a95",
+      "total_base_encounter_cost": "7072.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "51370692-6296-3150-8672-559fc73f964f",
+      "organization_name": "BRIGHAM & WOMENS HOSPITAL INC",
+      "patient_id": "0c68cf3c-de5c-e2b6-04e0-0d8ccf4ca76d",
+      "total_base_encounter_cost": "1457.94"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "51370692-6296-3150-8672-559fc73f964f",
+      "organization_name": "BRIGHAM & WOMENS HOSPITAL INC",
+      "patient_id": "96cbbb7a-3996-8d07-80f3-f9dadd3cfec7",
+      "total_base_encounter_cost": "773.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "51759ecf-0948-3f61-b8fc-09dd8f2b90a1",
+      "organization_name": "FAIRVIEW COMMONS NURSING & REHABILITATION CENTER",
+      "patient_id": "492dfa32-d7b8-faf8-c7d9-ba12d95f82cd",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "51d38e67-9350-39b8-bbb3-91cc879ae415",
+      "organization_name": "HIGHLANDS  THE",
+      "patient_id": "242e8aeb-c9c2-0594-a1f3-15ce7014698e",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 47,
+      "gender": "F",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "patient_id": "dacd76f7-1058-504d-47e9-c2cebc1ac573",
+      "total_base_encounter_cost": "6647.83"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 56,
+      "gender": "F",
+      "organization_id": "53f086de-2fc7-3d35-92c2-aca4ed944e7f",
+      "organization_name": "LAWRENCE GENERAL HOSPITAL",
+      "patient_id": "c0f85a14-440d-79b8-1a24-9792cf230f87",
+      "total_base_encounter_cost": "5325.67"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "5581e43d-0463-3a0b-afc7-a60aea5ac96c",
+      "organization_name": "GREATER LAWRENCE FAMILY HEALTH CENTER INC",
+      "patient_id": "412924da-140d-9d54-d207-5716147fffa1",
+      "total_base_encounter_cost": "2052.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 6,
+      "gender": "M",
+      "organization_id": "5581e43d-0463-3a0b-afc7-a60aea5ac96c",
+      "organization_name": "GREATER LAWRENCE FAMILY HEALTH CENTER INC",
+      "patient_id": "d8bb1b82-8deb-201a-0fe8-308f79ce31a8",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "M",
+      "organization_id": "57e4e5fa-d68d-3caa-a5ad-37beb1b51207",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "patient_id": "13cca394-008d-dcfa-eac3-fc130583f321",
+      "total_base_encounter_cost": "684.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "M",
+      "organization_id": "587f07bd-7d69-3291-9aea-abef74f30045",
+      "organization_name": "ROOTED WELLNESS LLC",
+      "patient_id": "ae3546fc-4eff-79b7-276e-33c7b1beb735",
+      "total_base_encounter_cost": "1094.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "5b0cd0a0-f277-3a66-bee6-d64b5be4a3f5",
+      "organization_name": "BERKSHIRE MEDICAL CENTER INC - 1",
+      "patient_id": "7dd14aa8-7b82-4f0f-41a6-462265709b20",
+      "total_base_encounter_cost": "941.05"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "5c896155-eb9a-383e-9162-a43ebb7f1cc5",
+      "organization_name": "LINDEN PONDS",
+      "patient_id": "4ecd0e49-cbdb-31b8-06ae-258290d6c788",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "5fcff9db-16e4-3e56-aa78-abbc16338097",
+      "organization_name": "THE LOWELL GENERAL HOSPITAL",
+      "patient_id": "93547944-a253-d0bb-fffe-68a8adee95da",
+      "total_base_encounter_cost": "1055.11"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "5fcff9db-16e4-3e56-aa78-abbc16338097",
+      "organization_name": "THE LOWELL GENERAL HOSPITAL",
+      "patient_id": "2571ad10-0831-bf71-4731-6f7c298b20c7",
+      "total_base_encounter_cost": "598.85"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "609ec9f1-e806-3427-b912-9e3b2915521d",
+      "organization_name": "HOLYOKE VISITING NURSE ASSOC",
+      "patient_id": "8034b960-0ebd-4e25-e008-d3f60d1b51fe",
+      "total_base_encounter_cost": "1023.26"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "609ec9f1-e806-3427-b912-9e3b2915521d",
+      "organization_name": "HOLYOKE VISITING NURSE ASSOC",
+      "patient_id": "3f1cdc02-cefc-7d35-e532-d1db16745688",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "63b4f233-fb49-3b1e-a17c-2d572367b131",
+      "organization_name": "GERMAN CENTER FOR EXTENDED CARE",
+      "patient_id": "97dec775-c4a9-6bb3-f645-63542e24ad07",
+      "total_base_encounter_cost": "438.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "63cb4d95-04a9-3a35-b5d9-f89e0377a48d",
+      "organization_name": "STURDY MEMORIAL HOSPITAL INC",
+      "patient_id": "96273e26-32fc-3db7-aacb-bb44801d336e",
+      "total_base_encounter_cost": "1030.19"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "65eda534-1bdc-3192-8d02-1c3764447790",
+      "organization_name": "PERSONAL PHYSICIANS HEALTHCARE PC",
+      "patient_id": "b11899dd-7755-73bd-cc39-d6eea54d15a1",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "67cade01-dcfe-37b7-8e2c-b712d9e6fbba",
+      "organization_name": "RUTLAND FAMILY HEALTH CENTER",
+      "patient_id": "b6bb2907-5188-8689-8b76-341664e59cb2",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "67cade01-dcfe-37b7-8e2c-b712d9e6fbba",
+      "organization_name": "RUTLAND FAMILY HEALTH CENTER",
+      "patient_id": "337f0745-95ef-af89-6f88-e00fe0e29b6d",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "67cade01-dcfe-37b7-8e2c-b712d9e6fbba",
+      "organization_name": "RUTLAND FAMILY HEALTH CENTER",
+      "patient_id": "c4ff5772-cb90-f9bd-9f85-4542e0ebf5fd",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "67d2f85b-ddc7-3ed0-b90b-6fa5b7b8358a",
+      "organization_name": "CHARLES RIVER COMMUNITY HEALTH  INC",
+      "patient_id": "279ca2a4-c2d9-4045-83de-f604ed069fe8",
+      "total_base_encounter_cost": "684.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "69cb2157-b620-3c51-9c94-f516462d2d55",
+      "organization_name": "FAMILY PRACTICE GROUP PC",
+      "patient_id": "bb494bf8-339d-d47a-e819-b9cd2a11f248",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 26,
+      "gender": "M",
+      "organization_id": "6aae7a31-90df-3455-ad8d-81f8cf2d21e8",
+      "organization_name": "BROCKTON HOSPITAL  INC.",
+      "patient_id": "4bfbd4ee-8869-b526-ecd0-f889f83e0d7c",
+      "total_base_encounter_cost": "2338.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 8,
+      "gender": "M",
+      "organization_id": "6aae7a31-90df-3455-ad8d-81f8cf2d21e8",
+      "organization_name": "BROCKTON HOSPITAL  INC.",
+      "patient_id": "f5d96290-3260-c984-2a87-3b03dfd52a9d",
+      "total_base_encounter_cost": "798.46"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 4,
+      "gender": "F",
+      "organization_id": "6b9c5830-a278-38ff-887f-ccefd74cf8e8",
+      "organization_name": "SOUTHEAST HEALTH CARE CENTER",
+      "patient_id": "765b0c56-0d24-6ccc-57ca-ec77b23b8f20",
+      "total_base_encounter_cost": "584.72"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "F",
+      "organization_id": "6cf8a214-8d57-3267-85e5-7719e15cd63e",
+      "organization_name": "LEMUEL SHATTUCK HOSPITAL",
+      "patient_id": "89316910-0675-d580-ea7d-2b516045ad3e",
+      "total_base_encounter_cost": "1739.50"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "6cf8a214-8d57-3267-85e5-7719e15cd63e",
+      "organization_name": "LEMUEL SHATTUCK HOSPITAL",
+      "patient_id": "ae3546fc-4eff-79b7-276e-33c7b1beb735",
+      "total_base_encounter_cost": "1057.27"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "70e3ad4f-b9ff-3f3e-9990-2cd7e23a9d1c",
+      "organization_name": "HEALTH-MD URGENT CARE",
+      "patient_id": "7fc5a38e-c3da-07c2-2015-d9802d305f0a",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "70e943de-a18b-3e03-a204-ecca2f01b6d1",
+      "organization_name": "OAKDALE REHABILITATION & SKILLED NURSING CENTER",
+      "patient_id": "b6bb2907-5188-8689-8b76-341664e59cb2",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 16,
+      "gender": "F",
+      "organization_id": "71472d9b-aa5c-3b49-a5c3-d0eee8859015",
+      "organization_name": "BOURNE FAMILY MEDICINE PC",
+      "patient_id": "be9df765-800a-5061-e0ff-34f9d0f79a95",
+      "total_base_encounter_cost": "2188.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "F",
+      "organization_id": "72f50aa0-d8c9-34dc-ac58-c428323f3bcd",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "patient_id": "a88d8253-7b27-4746-bc0f-c41e671b6237",
+      "total_base_encounter_cost": "2325.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "72f50aa0-d8c9-34dc-ac58-c428323f3bcd",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "patient_id": "815ff645-c396-834b-d0ee-0620a11710cf",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "7489f6e0-fee6-3fff-90b6-444868eb907c",
+      "organization_name": "ABBOTT HOME HEALTH CARE  INC",
+      "patient_id": "1c71f4c4-c4a6-47fd-6d52-182f2a8d0cf0",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 188,
+      "gender": "M",
+      "organization_id": "74ab949d-17ac-3309-83a0-13b4405c66aa",
+      "organization_name": "Fitchburg Outpatient Clinic",
+      "patient_id": "bbd027f2-6ec0-ef30-7696-c8a6afb66e44",
+      "total_base_encounter_cost": "25801.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "74ab949d-17ac-3309-83a0-13b4405c66aa",
+      "organization_name": "Fitchburg Outpatient Clinic",
+      "patient_id": "7c87af7a-02a0-d387-f6cd-9222e0559b77",
+      "total_base_encounter_cost": "638.88"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 5,
+      "gender": "M",
+      "organization_id": "74ab949d-17ac-3309-83a0-13b4405c66aa",
+      "organization_name": "Fitchburg Outpatient Clinic",
+      "patient_id": "007a32fb-33a3-6f75-2161-15a2ea6ed2bf",
+      "total_base_encounter_cost": "609.64"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "74ab949d-17ac-3309-83a0-13b4405c66aa",
+      "organization_name": "Fitchburg Outpatient Clinic",
+      "patient_id": "4ecd0e49-cbdb-31b8-06ae-258290d6c788",
+      "total_base_encounter_cost": "609.64"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 21,
+      "gender": "F",
+      "organization_id": "75846b1f-d0ec-3255-9bdd-d09eb0a9dd0d",
+      "organization_name": "HOLYOKE MEDICAL CENTER INC",
+      "patient_id": "7fc5a38e-c3da-07c2-2015-d9802d305f0a",
+      "total_base_encounter_cost": "2872.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "75f0d4cd-dbbb-3037-b6ad-2e99665728c7",
+      "organization_name": "HIGUCHI MEDICAL CARE  PLLC",
+      "patient_id": "7552a042-626c-d9fa-ccc1-523d94adc321",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "76281d34-caff-30e0-8545-bcdf33182109",
+      "organization_name": "CLIFTON REHABILITATION NURSING CENTER",
+      "patient_id": "254685ad-4f09-a8bf-bca9-85fafdfcf4c1",
+      "total_base_encounter_cost": "233.89"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "76b7dbb5-0a02-32a4-9a01-3511f7e45016",
+      "organization_name": "CARDIGAN NURSING & REHABILITATION CENTER",
+      "patient_id": "9345aa1d-acef-eea9-4904-f19b56249e76",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "76baa51d-0d0f-359d-a07b-7b999a43d42e",
+      "organization_name": "PATHWAYS HEALTHCARE LLC",
+      "patient_id": "111cdc71-87ec-e924-559b-09417c3bef49",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "7b20d1c4-c56b-3647-801c-5e4e13679073",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH INC",
+      "patient_id": "ad7717a7-c19a-ec34-0d65-121bc7b9335b",
+      "total_base_encounter_cost": "370.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "7b20d1c4-c56b-3647-801c-5e4e13679073",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH INC",
+      "patient_id": "1d670d3c-f290-52f4-9409-aaffd1eb59f5",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 114,
+      "gender": "M",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "patient_id": "007a32fb-33a3-6f75-2161-15a2ea6ed2bf",
+      "total_base_encounter_cost": "16254.12"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "patient_id": "0f24196d-4714-8a74-e3f7-19010527f7bb",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "patient_id": "2f3c8454-b3b8-bab6-0b8a-7c2da8723a62",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "patient_id": "88deb12c-4d82-d1bc-6298-7cee4e3c3d0d",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "7b7ce654-a413-37d1-9d34-97240c0ac580",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "patient_id": "16f7e7d8-91f7-81f6-505f-5f94988e8437",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "7c625dc4-2593-31eb-95fd-6a912832b8bb",
+      "organization_name": "BAYADA HOME HEALTH CARE  INC",
+      "patient_id": "111cdc71-87ec-e924-559b-09417c3bef49",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 19,
+      "gender": "M",
+      "organization_id": "7cd7fc5c-3fa7-3b6e-b3c9-0dbaec2a3470",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "patient_id": "0c1b260c-7f32-fdd5-15dd-1160caf24c2b",
+      "total_base_encounter_cost": "2599.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 18,
+      "gender": "F",
+      "organization_id": "7cd7fc5c-3fa7-3b6e-b3c9-0dbaec2a3470",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "patient_id": "ef74fec9-541e-fab6-90f5-540f1e951194",
+      "total_base_encounter_cost": "2462.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "7dcab1ad-0e13-3700-9eb0-70767c5e2b55",
+      "organization_name": "URGENT CARE PHYSICIANS PC",
+      "patient_id": "166840bf-b4f9-b8f0-d1ab-010f8cba3f31",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "80646050-1c76-3046-bbc8-fd5f0b7c34e6",
+      "organization_name": "COMMUNITY HEALTH CONNECTIONS  INC",
+      "patient_id": "242e8aeb-c9c2-0594-a1f3-15ce7014698e",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "817a1428-2045-3e89-9fa2-ef7d287d6fa5",
+      "organization_name": "GREATER LAWRENCE FAMILY HEALTH CENTER INC",
+      "patient_id": "dacd76f7-1058-504d-47e9-c2cebc1ac573",
+      "total_base_encounter_cost": "684.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "81b1ef2b-8d3c-3923-859d-ae56099e037a",
+      "organization_name": "19 VARNUM STREET OPERATING COMPANY  LLC",
+      "patient_id": "a67f6014-54d1-b630-8d51-954d2d26bd42",
+      "total_base_encounter_cost": "110.92"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 9,
+      "gender": "F",
+      "organization_id": "8424b5ec-ba0a-32e9-94ae-a9d397884093",
+      "organization_name": "GENTLE HOME CARE SERVICES",
+      "patient_id": "412924da-140d-9d54-d207-5716147fffa1",
+      "total_base_encounter_cost": "1257.15"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 26,
+      "gender": "F",
+      "organization_id": "845fbd9b-2d1c-39a8-8261-28ae40e4fab2",
+      "organization_name": "MILFORD REGIONAL MEDICAL CENTER",
+      "patient_id": "55612fe8-9071-4a97-8e4c-8cc653c8394c",
+      "total_base_encounter_cost": "3140.38"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 20,
+      "gender": "M",
+      "organization_id": "845fbd9b-2d1c-39a8-8261-28ae40e4fab2",
+      "organization_name": "MILFORD REGIONAL MEDICAL CENTER",
+      "patient_id": "ca4b7b2c-21a2-ec9e-5b86-d9fad9d45de0",
+      "total_base_encounter_cost": "2053.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "883f57b8-89c6-3dc4-b6da-047705c88623",
+      "organization_name": "SOUTHCOAST HOSPITALS GROUP INC",
+      "patient_id": "b3d9fe5d-04e1-dc3e-ceef-0719f236eff6",
+      "total_base_encounter_cost": "712.91"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "8a6e21d0-da20-3378-8176-4e5ad2b51983",
+      "organization_name": "TIMOTHY DANIELS HOUSE",
+      "patient_id": "0f24196d-4714-8a74-e3f7-19010527f7bb",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "patient_id": "abbe7ce8-820b-cb76-8d0c-02fe9d9decb0",
+      "total_base_encounter_cost": "1397.31"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "8af3b144-0e1a-3c90-937d-81a4ed026080",
+      "organization_name": "NORWOOD HOSPITAL",
+      "patient_id": "13cca394-008d-dcfa-eac3-fc130583f321",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "8bf5325a-c11b-35c4-b07d-17a5aeba8353",
+      "organization_name": "BEACON HOSPICE  AN AMYEDISYS COMPANY",
+      "patient_id": "ef74fec9-541e-fab6-90f5-540f1e951194",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341",
+      "organization_name": "MELROSE INTERNAL MEDICINE ASSOC PC",
+      "patient_id": "2989e622-947b-9319-2f76-95742872f1ae",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "8d5880eb-1dd8-31ea-b7c5-21709f3bb341",
+      "organization_name": "MELROSE INTERNAL MEDICINE ASSOC PC",
+      "patient_id": "69bacca4-0807-043d-cf29-3bcdd444566a",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "F",
+      "organization_id": "8e3ca57f-6f74-3d61-9803-ab1424290216",
+      "organization_name": "ACADEMY MANOR",
+      "patient_id": "c0f85a14-440d-79b8-1a24-9792cf230f87",
+      "total_base_encounter_cost": "1660.43"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "8ec2ca51-abb4-35dd-b90f-6c6aad6d2124",
+      "organization_name": "ALLIANCE HEALTH AT ROSEWOOD",
+      "patient_id": "0f5801b2-5a83-6af7-c532-d96b5b8af729",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "M",
+      "organization_id": "9043e647-568d-3e87-9fc0-756a416392d3",
+      "organization_name": "INTERNAL MEDICINE PHYSICIANS OF THE NORTH SHORE",
+      "patient_id": "bd9dfdd1-aebf-018a-774f-e531d29678e5",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "9203d0d2-ca7d-3421-9361-974402ffb561",
+      "organization_name": "HILLTOWN COMMUNITY HEALTH CENTERS INC",
+      "patient_id": "472230dc-418a-5d70-da36-9e9e320dcaec",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "92d919ab-8380-3fda-a5f1-838e69b819c1",
+      "organization_name": "ZANJABEE INTEGRATIVE MEDICINE AND PRIMARY CARE LLC",
+      "patient_id": "9e4e42fd-f967-3b5a-5134-8402b1f12b6c",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "94ac48ba-e215-3ab9-ba88-a0b926d29cef",
+      "organization_name": "MEDFORD REHABILITATION AND NURSING CENTER",
+      "patient_id": "5558c6b0-d8ba-1121-802b-45b77a0b2215",
+      "total_base_encounter_cost": "257.10"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "94ac48ba-e215-3ab9-ba88-a0b926d29cef",
+      "organization_name": "MEDFORD REHABILITATION AND NURSING CENTER",
+      "patient_id": "65cc56ef-1ffc-bfac-aa6f-fe828e6da128",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "95f6c328-96dd-3fb8-a56e-9aad566094b4",
+      "organization_name": "EXCEL HOME CARE SERVICES INC",
+      "patient_id": "ea20ca42-d23e-df84-54aa-4e011c777025",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "9656a864-3b93-356f-9fa6-d7988e249977",
+      "organization_name": "ENRICH WELLNESS HEALTH CENTER LLC",
+      "patient_id": "49dfe873-b7aa-0c75-5a43-4bcc125bc3e9",
+      "total_base_encounter_cost": "684.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "966245ce-e84d-36b0-a838-2e0b5bb2e668",
+      "organization_name": "MATTAPAN COMMUNITY HEALTH CENTER",
+      "patient_id": "e867c605-5382-756c-1d1f-a012fbc8d3b5",
+      "total_base_encounter_cost": "380.07"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "981338c4-287c-3621-bc45-8b0b9f1b8922",
+      "organization_name": "DR. HE'S PRIMARY CARE FOR ADULTS INC",
+      "patient_id": "b177c33a-b882-ad97-1865-1803f643116a",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 9,
+      "gender": "M",
+      "organization_id": "9a20d707-68e4-32c0-b2b2-2f5d5c2012cd",
+      "organization_name": "CLARITY HEALTH & WELLNESS LLC",
+      "patient_id": "cc63c2f1-1db0-28cb-0324-8be7310ddadd",
+      "total_base_encounter_cost": "1231.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 24,
+      "gender": "F",
+      "organization_id": "9adfae03-673d-365d-9052-f705098fa3e4",
+      "organization_name": "THE SHRINERS HOSPITAL FOR CHILDREN",
+      "patient_id": "a88d8253-7b27-4746-bc0f-c41e671b6237",
+      "total_base_encounter_cost": "2347.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "9ce6072b-d039-3cde-8eaf-950211b8ae88",
+      "organization_name": "MIDDLETON FAMILY MEDICINE URGENT CARE  LLC",
+      "patient_id": "d90eef0c-f760-8eca-3edc-e289e9b1ff52",
+      "total_base_encounter_cost": "427.74"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "9cec3b3c-fe3f-344e-b9c3-e414dafcd19f",
+      "organization_name": "120 MAIN STREET OPERATOR LLC",
+      "patient_id": "73982c5e-bf00-2a88-6a08-26a3030898c8",
+      "total_base_encounter_cost": "110.92"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 99,
+      "gender": "M",
+      "organization_id": "9d0e702d-50a0-3f4c-9126-0951d560fd4b",
+      "organization_name": "NEW ENGLAND REHABILITATION SERVICES OF CENTRAL MASSACHUSETTS INC",
+      "patient_id": "337f0745-95ef-af89-6f88-e00fe0e29b6d",
+      "total_base_encounter_cost": "12222.88"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 12,
+      "gender": "F",
+      "organization_id": "9d0e702d-50a0-3f4c-9126-0951d560fd4b",
+      "organization_name": "NEW ENGLAND REHABILITATION SERVICES OF CENTRAL MASSACHUSETTS INC",
+      "patient_id": "c4ff5772-cb90-f9bd-9f85-4542e0ebf5fd",
+      "total_base_encounter_cost": "1254.72"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 45,
+      "gender": "F",
+      "organization_id": "9d2a1656-0f4d-30d1-bc63-eb365a05529c",
+      "organization_name": "STEWARD GOOD SAMARITAN MEDICAL CENTER  INC.",
+      "patient_id": "1c71f4c4-c4a6-47fd-6d52-182f2a8d0cf0",
+      "total_base_encounter_cost": "5332.53"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 22,
+      "gender": "F",
+      "organization_id": "9d989fcf-4ad9-3972-ada3-f275d967781e",
+      "organization_name": "FALMOUTH HOSPITAL ASSOCIATION INC",
+      "patient_id": "1d1330ae-1be0-09c5-040e-dc59176bf0d5",
+      "total_base_encounter_cost": "2338.34"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "9dbd44ba-59b2-3d1d-ac91-3880af8081d2",
+      "organization_name": "INTEGRATIVE FAMILY MEDICINE ASSOCIATES",
+      "patient_id": "2571ad10-0831-bf71-4731-6f7c298b20c7",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 4,
+      "gender": "M",
+      "organization_id": "9e469108-97a0-350a-b6ba-be2a286b3dcc",
+      "organization_name": "METRO WEST REHAB CORP",
+      "patient_id": "88deb12c-4d82-d1bc-6298-7cee4e3c3d0d",
+      "total_base_encounter_cost": "456.26"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "9fbf3c5e-5f22-3b9f-9032-39d6de320874",
+      "organization_name": "METRO WEST REHAB CORP",
+      "patient_id": "88deb12c-4d82-d1bc-6298-7cee4e3c3d0d",
+      "total_base_encounter_cost": "1197.70"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "9fbf3c5e-5f22-3b9f-9032-39d6de320874",
+      "organization_name": "METRO WEST REHAB CORP",
+      "patient_id": "2f3c8454-b3b8-bab6-0b8a-7c2da8723a62",
+      "total_base_encounter_cost": "171.10"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 1,
+      "encounter_count": 9,
+      "gender": "F",
+      "organization_id": "9fdce5d5-d4d0-3156-a8d5-8757bfe4e9b3",
+      "organization_name": "ONE CALL HEALTHCARE PLLC",
+      "patient_id": "e4f07ffe-9732-4495-2876-3829e3677829",
+      "total_base_encounter_cost": "1231.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "a06b1a97-d6ce-3ea1-ba4a-2ef85a8114ab",
+      "organization_name": "APPLE VALLEY CENTER",
+      "patient_id": "1c51694e-3b0d-eb59-c08c-62414aeba810",
+      "total_base_encounter_cost": "438.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "M",
+      "organization_id": "a194e94a-dd16-347e-95ea-8d00052c14d1",
+      "organization_name": "BASS RIVER HEALTHCARE ASSOCIATES INC",
+      "patient_id": "34dd4106-4635-e94b-c4b1-640b0ea3c80d",
+      "total_base_encounter_cost": "2325.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "F",
+      "organization_id": "a1a024f0-95e2-3db4-a771-e2f17c5da162",
+      "organization_name": "FAMILY AND COMMUNITY RESOURCES INC",
+      "patient_id": "0c68cf3c-de5c-e2b6-04e0-0d8ccf4ca76d",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "a25107f7-f4f5-36fc-98e4-f3e1b5875c91",
+      "organization_name": "MASS GENERAL BRIGHAM URGENT CARE LLC",
+      "patient_id": "9e4e42fd-f967-3b5a-5134-8402b1f12b6c",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "a25107f7-f4f5-36fc-98e4-f3e1b5875c91",
+      "organization_name": "MASS GENERAL BRIGHAM URGENT CARE LLC",
+      "patient_id": "e4f07ffe-9732-4495-2876-3829e3677829",
+      "total_base_encounter_cost": "285.16"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "a25107f7-f4f5-36fc-98e4-f3e1b5875c91",
+      "organization_name": "MASS GENERAL BRIGHAM URGENT CARE LLC",
+      "patient_id": "bb494bf8-339d-d47a-e819-b9cd2a11f248",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "a2df2aea-9c53-31f4-baea-02ea5ea1e553",
+      "organization_name": "BUCKLEY-GREENFIELD HEALTHCARE CENTER",
+      "patient_id": "472230dc-418a-5d70-da36-9e9e320dcaec",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 16,
+      "gender": "M",
+      "organization_id": "a2f8d8fe-665e-390f-8b9b-efdc0b14a77c",
+      "organization_name": "LOWELL COMMUNITY HEALTH CENTER",
+      "patient_id": "a67f6014-54d1-b630-8d51-954d2d26bd42",
+      "total_base_encounter_cost": "2162.22"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "a43fd704-ddbc-3f63-b3a0-e97c5d42ab5e",
+      "organization_name": "BLUPOINT MANAGEMENT II LLC",
+      "patient_id": "55612fe8-9071-4a97-8e4c-8cc653c8394c",
+      "total_base_encounter_cost": "110.92"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 65,
+      "gender": "F",
+      "organization_id": "a537b406-fdfa-36b4-84da-12512e7e6c63",
+      "organization_name": "STEWARD ST. ANNES HOSPITAL CORPORATION",
+      "patient_id": "765b0c56-0d24-6ccc-57ca-ec77b23b8f20",
+      "total_base_encounter_cost": "8697.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 235,
+      "gender": "M",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "patient_id": "007a32fb-33a3-6f75-2161-15a2ea6ed2bf",
+      "total_base_encounter_cost": "20849.24"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "patient_id": "4b286419-9530-1f2f-b9f9-638a40f29024",
+      "total_base_encounter_cost": "1311.76"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "a6964d47-8af0-3df2-b99d-d8414eb1cfa3",
+      "organization_name": "ARBOUR-FULLER HOSPITAL",
+      "patient_id": "10bb8914-0338-90ea-87ff-9231ff231563",
+      "total_base_encounter_cost": "855.50"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "M",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "patient_id": "3becd134-79d8-dc95-1d60-a9255e9e210b",
+      "total_base_encounter_cost": "2325.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "patient_id": "37cd4685-45ad-8602-7fff-2b04af9bc008",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "a8f1424c-00bc-3403-8db5-cd600978f3a4",
+      "organization_name": "CONNECTICUT RIVER INTERNISTS. LLP",
+      "patient_id": "e34fa1e8-0cbc-0d22-89d4-6996de874bd8",
+      "total_base_encounter_cost": "410.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "aa682136-a4df-3942-9f50-e6fcee6c0b73",
+      "organization_name": "SOUTHWOOD AT NORWELL NURSING CTR",
+      "patient_id": "ad7717a7-c19a-ec34-0d65-121bc7b9335b",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "aaa7ebaf-b1a0-38c1-ba89-a16712cf431c",
+      "organization_name": "BRIDGEWATER NURSING HOME",
+      "patient_id": "96cbbb7a-3996-8d07-80f3-f9dadd3cfec7",
+      "total_base_encounter_cost": "87.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 18,
+      "gender": "M",
+      "organization_id": "aad05540-c9cb-3805-b3c4-f9b9d9b42b2e",
+      "organization_name": "RIVER'S EDGE PRIMARY CARE LLC",
+      "patient_id": "ea20ca42-d23e-df84-54aa-4e011c777025",
+      "total_base_encounter_cost": "2462.40"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 2,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "aad05540-c9cb-3805-b3c4-f9b9d9b42b2e",
+      "organization_name": "RIVER'S EDGE PRIMARY CARE LLC",
+      "patient_id": "bbd027f2-6ec0-ef30-7696-c8a6afb66e44",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 21,
+      "gender": "F",
+      "organization_id": "aade280a-3b90-3e48-9648-91109a964a63",
+      "organization_name": "AP MEDICAL LLC",
+      "patient_id": "38ff4835-fbc3-9099-7614-4f1499549dfe",
+      "total_base_encounter_cost": "2712.63"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 4,
+      "gender": "M",
+      "organization_id": "aade280a-3b90-3e48-9648-91109a964a63",
+      "organization_name": "AP MEDICAL LLC",
+      "patient_id": "574b44d2-2cda-01bd-6c1e-c5f80869b83e",
+      "total_base_encounter_cost": "342.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "ab701a70-a658-340e-8f69-ee196a7d40c6",
+      "organization_name": "CAREWELL URGENT CARE CENTERS OF MA  PC",
+      "patient_id": "24063415-797f-9c67-c94c-067c97345275",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 22,
+      "gender": "F",
+      "organization_id": "ac0fde88-b0ad-3388-a4a8-b8fc2a4f4af2",
+      "organization_name": "NEW ENGLAND SINAI HOSPITAL",
+      "patient_id": "49dfe873-b7aa-0c75-5a43-4bcc125bc3e9",
+      "total_base_encounter_cost": "2702.39"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "ad482681-b4c4-3fce-ac59-78c83d31b0ba",
+      "organization_name": "BEAR MT FRANKLIN LLC",
+      "patient_id": "007a32fb-33a3-6f75-2161-15a2ea6ed2bf",
+      "total_base_encounter_cost": "110.92"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 20,
+      "gender": "M",
+      "organization_id": "b014aec7-7bd8-351f-8808-3e280cbc5be6",
+      "organization_name": "STEWARD HOLY FAMILY HOSPITAL INC",
+      "patient_id": "10f38e84-4e7a-02a0-5500-ba5a7611b583",
+      "total_base_encounter_cost": "1827.22"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 18,
+      "gender": "F",
+      "organization_id": "b03b624d-c939-3688-986d-9555b8009a3b",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "patient_id": "3f1cdc02-cefc-7d35-e532-d1db16745688",
+      "total_base_encounter_cost": "2462.40"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 2,
+      "encounter_count": 9,
+      "gender": "M",
+      "organization_id": "b03b624d-c939-3688-986d-9555b8009a3b",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "patient_id": "f75ba0c0-3571-3d63-e40b-fbd8571ce025",
+      "total_base_encounter_cost": "1231.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "b03b624d-c939-3688-986d-9555b8009a3b",
+      "organization_name": "HOLYOKE HEALTH CENTER INC",
+      "patient_id": "8034b960-0ebd-4e25-e008-d3f60d1b51fe",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 40,
+      "gender": "F",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "patient_id": "111cdc71-87ec-e924-559b-09417c3bef49",
+      "total_base_encounter_cost": "5361.02"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 32,
+      "gender": "F",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "patient_id": "97dec775-c4a9-6bb3-f645-63542e24ad07",
+      "total_base_encounter_cost": "3992.26"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 13,
+      "gender": "M",
+      "organization_id": "b242f971-3c74-3778-b148-81366c1e6a3f",
+      "organization_name": "WALDEN BEHAVIORAL CARE LLC",
+      "patient_id": "d5d05a24-dcb7-6e73-aa1f-102d511fb290",
+      "total_base_encounter_cost": "1215.66"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "b3312a2d-37e9-35a8-b50d-6c165c437baa",
+      "organization_name": "DIMOCK COMMUNITY HEALTH CENTER  INC",
+      "patient_id": "89316910-0675-d580-ea7d-2b516045ad3e",
+      "total_base_encounter_cost": "1377.38"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "b3312a2d-37e9-35a8-b50d-6c165c437baa",
+      "organization_name": "DIMOCK COMMUNITY HEALTH CENTER  INC",
+      "patient_id": "2d2b5b8c-4a13-4ca9-c867-64c8dbed0471",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "b3ada130-6443-3a8e-98c7-4ec127a2b0c4",
+      "organization_name": "LIFE CARE CENTER OF ACTON",
+      "patient_id": "2571ad10-0831-bf71-4731-6f7c298b20c7",
+      "total_base_encounter_cost": "438.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "b3ada130-6443-3a8e-98c7-4ec127a2b0c4",
+      "organization_name": "LIFE CARE CENTER OF ACTON",
+      "patient_id": "93547944-a253-d0bb-fffe-68a8adee95da",
+      "total_base_encounter_cost": "438.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "b3b56527-d366-3353-bca9-266a12f23051",
+      "organization_name": "LYDIA TAFT HOUSE",
+      "patient_id": "55612fe8-9071-4a97-8e4c-8cc653c8394c",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 16,
+      "gender": "F",
+      "organization_id": "b3f4de6b-901d-3856-ba81-35dc48a63d17",
+      "organization_name": "BLUEPRINT HEALTHCARE LLC",
+      "patient_id": "c0f85a14-440d-79b8-1a24-9792cf230f87",
+      "total_base_encounter_cost": "2188.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "b574fc4f-313c-38a4-9baf-7e12e431a499",
+      "organization_name": "SAVARD & MOSKOS EYE HEALTH CARE  LLC",
+      "patient_id": "96cbbb7a-3996-8d07-80f3-f9dadd3cfec7",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "b5e6f1bd-c744-3556-9775-5ff8399eea33",
+      "organization_name": "CONCORD INTERNAL MEDICINE ASSOCIATES  P.C.",
+      "patient_id": "93547944-a253-d0bb-fffe-68a8adee95da",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 52,
+      "gender": "F",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "patient_id": "69bacca4-0807-043d-cf29-3bcdd444566a",
+      "total_base_encounter_cost": "7075.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 8,
+      "gender": "M",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "patient_id": "fd51467b-6db3-bca2-66fc-f19eeaaa7e33",
+      "total_base_encounter_cost": "684.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 6,
+      "gender": "M",
+      "organization_id": "b6eeaaf7-1683-3bcb-b6ee-81ce304636ef",
+      "organization_name": "MELROSEWAKEFIELD HEALTHCARE  INC",
+      "patient_id": "2989e622-947b-9319-2f76-95742872f1ae",
+      "total_base_encounter_cost": "513.30"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "bac9dc0c-cb0f-3fa6-aa12-819dd0fb922a",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "patient_id": "bb494bf8-339d-d47a-e819-b9cd2a11f248",
+      "total_base_encounter_cost": "1568.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 15,
+      "gender": "M",
+      "organization_id": "bac9dc0c-cb0f-3fa6-aa12-819dd0fb922a",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "patient_id": "3428c73d-cb8d-c081-e31c-bfee397eb4bb",
+      "total_base_encounter_cost": "1397.31"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "bac9dc0c-cb0f-3fa6-aa12-819dd0fb922a",
+      "organization_name": "CAMBRIDGE PUBLIC HEALTH COMMISSION",
+      "patient_id": "815ff645-c396-834b-d0ee-0620a11710cf",
+      "total_base_encounter_cost": "598.84"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "bb3d48eb-0c30-34f4-8950-790fc984741b",
+      "organization_name": "SOUTH END COMMUNITY HEALTH CENTER INC",
+      "patient_id": "068177c1-8d2f-d13f-6a1d-227d04383923",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "bccd7d67-203c-3d93-b6b0-bff5a146cd1d",
+      "organization_name": "CARECENTRAL URGENT CARE MEDICAL GROUP PC",
+      "patient_id": "1c71f4c4-c4a6-47fd-6d52-182f2a8d0cf0",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "be509ccb-bfb7-3b87-8945-8426b689ef9d",
+      "organization_name": "BOSTON HOME  INC (THE)",
+      "patient_id": "a88d8253-7b27-4746-bc0f-c41e671b6237",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "be509ccb-bfb7-3b87-8945-8426b689ef9d",
+      "organization_name": "BOSTON HOME  INC (THE)",
+      "patient_id": "7552a042-626c-d9fa-ccc1-523d94adc321",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "bf556284-7513-3620-a10e-5393183a9a87",
+      "organization_name": "STEWARD ST. ANNES HOSPITAL CORPORATION",
+      "patient_id": "dbfd10e4-5882-fd43-1dfe-6b95d943bd1b",
+      "total_base_encounter_cost": "773.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "c0132cf6-1703-3aad-89b4-cc2f2bbc123e",
+      "organization_name": "MARISTHILL NURSING & REHABILITATION CENTER",
+      "patient_id": "279ca2a4-c2d9-4045-83de-f604ed069fe8",
+      "total_base_encounter_cost": "438.54"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "c05d73d0-b348-32ce-9fe5-13a720950f37",
+      "organization_name": "URGENT HELP CHELMSFORD PC",
+      "patient_id": "4091b9f5-1779-c891-ea3d-0ef10828bcbd",
+      "total_base_encounter_cost": "142.58"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "M",
+      "organization_id": "c0a33465-d309-3d2a-932e-9d554a7cc19c",
+      "organization_name": "T MASSACHUSETTS  LLC",
+      "patient_id": "b6bb2907-5188-8689-8b76-341664e59cb2",
+      "total_base_encounter_cost": "969.56"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 59,
+      "gender": "F",
+      "organization_id": "c272e12f-e154-3fee-b05d-b7c0cab2657d",
+      "organization_name": "STEWARD NORWOOD HOSPITAL INC",
+      "patient_id": "abbe7ce8-820b-cb76-8d0c-02fe9d9decb0",
+      "total_base_encounter_cost": "6815.38"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "F",
+      "organization_id": "c5742266-625d-3824-9ed3-4b5c6bc3e296",
+      "organization_name": "SPECTRUM HEALTHCARE PARTNERS PA",
+      "patient_id": "9345aa1d-acef-eea9-4904-f19b56249e76",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "c5d5a544-0277-342f-8422-d30848a82438",
+      "organization_name": "FAMILY SERVICE ASSOCIATION OF GREATER FALL RIVER INC",
+      "patient_id": "b3d9fe5d-04e1-dc3e-ceef-0719f236eff6",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "c64c848c-0315-3115-87fa-80c360bb6a73",
+      "organization_name": "FENWAY COMMUNITY HEALTH CENTER  INC",
+      "patient_id": "f20d33c2-0ef0-d1a8-d646-5a0b029097b1",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 5,
+      "gender": "M",
+      "organization_id": "c656d426-a307-372e-85f4-add29b4f178b",
+      "organization_name": "VMD PRIMARY PROVIDERS OF RHODE ISLAND PC",
+      "patient_id": "254685ad-4f09-a8bf-bca9-85fafdfcf4c1",
+      "total_base_encounter_cost": "684.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 55,
+      "gender": "M",
+      "organization_id": "c709c5eb-ddd7-3778-84f7-0931a4d1c718",
+      "organization_name": "HEBREW SENIORLIFE AFFILIATED MEDICAL GROUP INC",
+      "patient_id": "b76d5c14-f629-cf57-5d6d-93fb3ab63dce",
+      "total_base_encounter_cost": "5122.46"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 47,
+      "gender": "F",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "patient_id": "35888667-7e81-9343-2db6-3cfa9fa4e01b",
+      "total_base_encounter_cost": "6305.65"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 50,
+      "gender": "F",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "patient_id": "504af6a2-451e-d45e-cbc9-c8d7e3a34f2f",
+      "total_base_encounter_cost": "5407.55"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "c7542447-e06e-32cb-b6db-243c23a0dbc2",
+      "organization_name": "FRANCISCAN HOSPITAL FOR CHILDREN INC",
+      "patient_id": "b11899dd-7755-73bd-cc39-d6eea54d15a1",
+      "total_base_encounter_cost": "1169.17"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "c8c30d67-e7cc-30ab-972d-28e97aff18a7",
+      "organization_name": "FATHERS UPLIFT FAMILY GROUP LLC",
+      "patient_id": "2d2b5b8c-4a13-4ca9-c867-64c8dbed0471",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 13,
+      "gender": "F",
+      "organization_id": "c9aabcbd-d4e0-391f-8980-d0be6934ea82",
+      "organization_name": "VIGILANT FAMILY HEALTH CLINIC  INC.",
+      "patient_id": "1c71f4c4-c4a6-47fd-6d52-182f2a8d0cf0",
+      "total_base_encounter_cost": "1778.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "ca1c0a76-f601-3a1c-a448-689cd3d56bb1",
+      "organization_name": "PILGRIM REHABILITATION & SKILLED NURSING CENTER",
+      "patient_id": "bd9dfdd1-aebf-018a-774f-e531d29678e5",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "M",
+      "organization_id": "cabc0f0d-dcca-34a2-bc6b-519ed1cc7f74",
+      "organization_name": "ACHIEVE WELLNESS  LLC",
+      "patient_id": "10f38e84-4e7a-02a0-5500-ba5a7611b583",
+      "total_base_encounter_cost": "2052.00"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "F",
+      "organization_id": "ce3b504c-f15c-3bcf-ba6e-dcb551cc7d7f",
+      "organization_name": "BOSTON HEALTH CARE FOR THE HOMELESS PROGRAM INC",
+      "patient_id": "7c87af7a-02a0-d387-f6cd-9222e0559b77",
+      "total_base_encounter_cost": "1094.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 9,
+      "gender": "M",
+      "organization_id": "ce4d0501-49eb-396a-bc56-545fdfc624b0",
+      "organization_name": "MARTHA'S VINEYARD HOSPITAL INC",
+      "patient_id": "ec084d82-e517-88af-cc1d-a0881be0f970",
+      "total_base_encounter_cost": "884.01"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "F",
+      "organization_id": "d0894f6b-78d7-338d-82ad-b63de4d40014",
+      "organization_name": "MOUNT AUBURN HOSPITAL",
+      "patient_id": "279ca2a4-c2d9-4045-83de-f604ed069fe8",
+      "total_base_encounter_cost": "370.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "d140ed3f-2696-3e78-bd77-1c959ec4fc4d",
+      "organization_name": "HATHAWAY MANOR EXTENDED CARE",
+      "patient_id": "38ff4835-fbc3-9099-7614-4f1499549dfe",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 1,
+      "encounter_count": 86,
+      "gender": "M",
+      "organization_id": "d1d4d104-68cb-356b-9086-888de7d2826f",
+      "organization_name": "Framingham Outpatient Clinic",
+      "patient_id": "0f24196d-4714-8a74-e3f7-19010527f7bb",
+      "total_base_encounter_cost": "8297.93"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 2,
+      "encounter_count": 36,
+      "gender": "M",
+      "organization_id": "d1d4d104-68cb-356b-9086-888de7d2826f",
+      "organization_name": "Framingham Outpatient Clinic",
+      "patient_id": "2f3c8454-b3b8-bab6-0b8a-7c2da8723a62",
+      "total_base_encounter_cost": "4179.90"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "d2284f74-b6da-3a15-9791-84cdf2db18fb",
+      "organization_name": "EAST FALMOUTH FAMILY PRACTICE PC",
+      "patient_id": "ec084d82-e517-88af-cc1d-a0881be0f970",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 19,
+      "gender": "M",
+      "organization_id": "d3085315-9893-34c7-8889-3a31dc17c2b0",
+      "organization_name": "WALPOLE MEDICAL CENTER  PC",
+      "patient_id": "007a32fb-33a3-6f75-2161-15a2ea6ed2bf",
+      "total_base_encounter_cost": "2599.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 11,
+      "gender": "M",
+      "organization_id": "d3085315-9893-34c7-8889-3a31dc17c2b0",
+      "organization_name": "WALPOLE MEDICAL CENTER  PC",
+      "patient_id": "13cca394-008d-dcfa-eac3-fc130583f321",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "d3085315-9893-34c7-8889-3a31dc17c2b0",
+      "organization_name": "WALPOLE MEDICAL CENTER  PC",
+      "patient_id": "34c7949d-7d70-2d32-dbe4-129496a384ea",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "M",
+      "organization_id": "d613e441-68e8-3502-8adb-3f770a1276bf",
+      "organization_name": "PALMER FAMILY SERVICES LLC",
+      "patient_id": "ca4b7b2c-21a2-ec9e-5b86-d9fad9d45de0",
+      "total_base_encounter_cost": "2052.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 5,
+      "gender": "F",
+      "organization_id": "d613e441-68e8-3502-8adb-3f770a1276bf",
+      "organization_name": "PALMER FAMILY SERVICES LLC",
+      "patient_id": "55612fe8-9071-4a97-8e4c-8cc653c8394c",
+      "total_base_encounter_cost": "684.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "d70d47dc-b40c-3a04-8342-35cbfe716409",
+      "organization_name": "SENIOR HEALTHCARE ASSOCIATES INC",
+      "patient_id": "b76d5c14-f629-cf57-5d6d-93fb3ab63dce",
+      "total_base_encounter_cost": "1641.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 9,
+      "gender": "F",
+      "organization_id": "d70d47dc-b40c-3a04-8342-35cbfe716409",
+      "organization_name": "SENIOR HEALTHCARE ASSOCIATES INC",
+      "patient_id": "bae49511-dd8c-d6df-e7be-b77c768bedcc",
+      "total_base_encounter_cost": "1231.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 8,
+      "gender": "M",
+      "organization_id": "d9b71ccf-6649-3555-9e99-44eac0af257f",
+      "organization_name": "SERENITY HILL NURSING CENTER",
+      "patient_id": "007a32fb-33a3-6f75-2161-15a2ea6ed2bf",
+      "total_base_encounter_cost": "1169.44"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "d9b71ccf-6649-3555-9e99-44eac0af257f",
+      "organization_name": "SERENITY HILL NURSING CENTER",
+      "patient_id": "13cca394-008d-dcfa-eac3-fc130583f321",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "d9b71ccf-6649-3555-9e99-44eac0af257f",
+      "organization_name": "SERENITY HILL NURSING CENTER",
+      "patient_id": "4b286419-9530-1f2f-b9f9-638a40f29024",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "d9b71ccf-6649-3555-9e99-44eac0af257f",
+      "organization_name": "SERENITY HILL NURSING CENTER",
+      "patient_id": "96273e26-32fc-3db7-aacb-bb44801d336e",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "F",
+      "organization_id": "dac75bc1-cbfa-306b-9a0a-88d5edf3638d",
+      "organization_name": "BRIGHTON HOUSE REHABILITATION & NURSING CENTER",
+      "patient_id": "35888667-7e81-9343-2db6-3cfa9fa4e01b",
+      "total_base_encounter_cost": "292.36"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "dac75bc1-cbfa-306b-9a0a-88d5edf3638d",
+      "organization_name": "BRIGHTON HOUSE REHABILITATION & NURSING CENTER",
+      "patient_id": "b11899dd-7755-73bd-cc39-d6eea54d15a1",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 66,
+      "gender": "F",
+      "organization_id": "dae3ee01-f383-366e-9ad6-dc92963064ea",
+      "organization_name": "MERCY MEDICAL CTR",
+      "patient_id": "7fc5a38e-c3da-07c2-2015-d9802d305f0a",
+      "total_base_encounter_cost": "6508.95"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "db28cc9a-fdfb-35a6-aef7-ab9b933ef244",
+      "organization_name": "CAMBRIDGE REHABILITATION & NURSING CENTER",
+      "patient_id": "815ff645-c396-834b-d0ee-0620a11710cf",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 90,
+      "gender": "F",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "patient_id": "1c9ea0cc-8cef-5c42-9b2a-ecf6fb2a4627",
+      "total_base_encounter_cost": "11862.69"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "patient_id": "51bda7a1-3926-7bdb-b251-d602cf6ed79e",
+      "total_base_encounter_cost": "1142.82"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 12,
+      "gender": "M",
+      "organization_id": "dd280187-8662-3732-af81-595d10572911",
+      "organization_name": "4499 ACUSHNET AVENUE OPERATING COMPANY  LLC",
+      "patient_id": "6c669866-7041-1992-2938-40ff2a4520f7",
+      "total_base_encounter_cost": "1028.76"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "dd9914b0-9491-3330-a890-d34e95e497ea",
+      "organization_name": "CHILD & FAMILY SERVICES  INC.",
+      "patient_id": "1c9ea0cc-8cef-5c42-9b2a-ecf6fb2a4627",
+      "total_base_encounter_cost": "1368.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "df3f566c-97e5-31ed-b0fe-4b452666f736",
+      "organization_name": "CLASSIC HEALTHCARE MEDICAL GROUP LLC",
+      "patient_id": "034ccd79-62c4-ae8c-fe96-9f67dd6d7207",
+      "total_base_encounter_cost": "410.40"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "df3ffcde-b9eb-3965-acdf-f56a6d1424c4",
+      "organization_name": "CAREGROUP PARMENTER HOME CARE & HOSPICE INC",
+      "patient_id": "302b2f8f-6bb2-b242-d64d-ad27d469979f",
+      "total_base_encounter_cost": "137.53"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 14,
+      "gender": "M",
+      "organization_id": "dfc0bac0-55a9-3f25-b0e3-78f9f586560c",
+      "organization_name": "COMMUNITY HEALTH PROGRAMS  INC",
+      "patient_id": "492dfa32-d7b8-faf8-c7d9-ba12d95f82cd",
+      "total_base_encounter_cost": "1915.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 39,
+      "gender": "F",
+      "organization_id": "e09d4c49-c2ef-3b0f-9a46-3719d9219306",
+      "organization_name": "UMASS MEMORIAL HEALTHALLIANCE CLINTON HOSPITAL INC",
+      "patient_id": "242e8aeb-c9c2-0594-a1f3-15ce7014698e",
+      "total_base_encounter_cost": "4537.68"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "e1818b21-4458-3b9c-b2b8-7ed6f57ae078",
+      "organization_name": "LIFE CARE CENTER OF WILBRAHAM",
+      "patient_id": "bbd027f2-6ec0-ef30-7696-c8a6afb66e44",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 26,
+      "gender": "M",
+      "organization_id": "e2a4a148-7e7e-3df4-aa79-1835caf7baea",
+      "organization_name": "TOWN OF ACTON",
+      "patient_id": "93547944-a253-d0bb-fffe-68a8adee95da",
+      "total_base_encounter_cost": "3341.78"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "e2a8b444-9b8f-36ff-84c4-05ee98589482",
+      "organization_name": "WHITLEY WELLNESS LLC",
+      "patient_id": "73982c5e-bf00-2a88-6a08-26a3030898c8",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "e68de1a0-767e-3466-b9a6-43948ee073d3",
+      "organization_name": "GOOD SHEPHERD COMMUNITY CARE",
+      "patient_id": "b76d5c14-f629-cf57-5d6d-93fb3ab63dce",
+      "total_base_encounter_cost": "964.79"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "e68de1a0-767e-3466-b9a6-43948ee073d3",
+      "organization_name": "GOOD SHEPHERD COMMUNITY CARE",
+      "patient_id": "bae49511-dd8c-d6df-e7be-b77c768bedcc",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 4,
+      "gender": "M",
+      "organization_id": "e69e7cbb-8362-30d1-83f2-3a0c492fe2b1",
+      "organization_name": "PLYMOUTH CARVER PRIMARY CARE  P.C.",
+      "patient_id": "1d670d3c-f290-52f4-9409-aaffd1eb59f5",
+      "total_base_encounter_cost": "547.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "F",
+      "organization_id": "e6cc6043-299a-3581-8f6b-b3b5d62c46ae",
+      "organization_name": "CARING HEALTH CENTER  INC",
+      "patient_id": "3f0c90c7-2489-1306-ff69-868509c56635",
+      "total_base_encounter_cost": "2325.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "e6cc6043-299a-3581-8f6b-b3b5d62c46ae",
+      "organization_name": "CARING HEALTH CENTER  INC",
+      "patient_id": "166840bf-b4f9-b8f0-d1ab-010f8cba3f31",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 7,
+      "gender": "M",
+      "organization_id": "e6cc6043-299a-3581-8f6b-b3b5d62c46ae",
+      "organization_name": "CARING HEALTH CENTER  INC",
+      "patient_id": "868f2c18-1210-e4f6-d471-4b0b2e370225",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "e6cc6043-299a-3581-8f6b-b3b5d62c46ae",
+      "organization_name": "CARING HEALTH CENTER  INC",
+      "patient_id": "d1974b52-f588-45cf-5c27-9e5b1e47d889",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "e7722de2-0e62-3dc9-a163-a7003956673b",
+      "organization_name": "SEASONS HOSPICE & PALLIATIVE CARE OF MASS LLC",
+      "patient_id": "abbe7ce8-820b-cb76-8d0c-02fe9d9decb0",
+      "total_base_encounter_cost": "877.08"
+    },
+    {
+      "after_death_encounter_count": 1,
+      "cost_rank": 1,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "e7b77e8f-b607-3273-aef9-ad1bca48813f",
+      "organization_name": "ZION HEALTH & WELLNESS LLC",
+      "patient_id": "302b2f8f-6bb2-b242-d64d-ad27d469979f",
+      "total_base_encounter_cost": "2052.00"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "e854f053-5621-31fa-afa1-29040b0d7466",
+      "organization_name": "MATTAPAN COMMUNITY HEALTH CENTER  INC.",
+      "patient_id": "e867c605-5382-756c-1d1f-a012fbc8d3b5",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "ec7e487e-7e78-3eac-a9ee-37f8de98a0f9",
+      "organization_name": "COLONY CENTER FOR HEALTH & REHABILITATION",
+      "patient_id": "f5d96290-3260-c984-2a87-3b03dfd52a9d",
+      "total_base_encounter_cost": "403.28"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 78,
+      "gender": "F",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "patient_id": "9345aa1d-acef-eea9-4904-f19b56249e76",
+      "total_base_encounter_cost": "7912.14"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 15,
+      "gender": "F",
+      "organization_id": "eee00932-ca82-36bc-b7e8-e3fff6dbaeaa",
+      "organization_name": "DANA FARBER CANCER INSTITUTE",
+      "patient_id": "4ecd0e49-cbdb-31b8-06ae-258290d6c788",
+      "total_base_encounter_cost": "1400.91"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 16,
+      "gender": "M",
+      "organization_id": "f00601d0-d49e-30ed-bc3e-314379f2103e",
+      "organization_name": "MELROSE FAMILY OPTICIANS LLC",
+      "patient_id": "fd51467b-6db3-bca2-66fc-f19eeaaa7e33",
+      "total_base_encounter_cost": "2188.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 3,
+      "gender": "M",
+      "organization_id": "f43f97f2-af04-3ed0-a42e-3681718cc9b2",
+      "organization_name": "BERKSHIRE MEDICAL CENTER INC",
+      "patient_id": "7dd14aa8-7b82-4f0f-41a6-462265709b20",
+      "total_base_encounter_cost": "370.71"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 7,
+      "gender": "F",
+      "organization_id": "f5b88e0f-3f0a-3400-b56f-26247e2a35ac",
+      "organization_name": "EDWARD M KENNEDY COMMUNITY HEALTH CENTER INC",
+      "patient_id": "24063415-797f-9c67-c94c-067c97345275",
+      "total_base_encounter_cost": "957.60"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "f68ebf98-ba5b-35af-b2bd-da56cc5b13be",
+      "organization_name": "SERENITY HOSPICE LLC",
+      "patient_id": "2571ad10-0831-bf71-4731-6f7c298b20c7",
+      "total_base_encounter_cost": "137.53"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 11,
+      "gender": "F",
+      "organization_id": "f6a306cf-7bd6-35f4-a6b7-2d07d273914c",
+      "organization_name": "APPLE MEDICAL CLINIC MA INC",
+      "patient_id": "091a4b71-31ee-8d39-c0a6-c021b3951aed",
+      "total_base_encounter_cost": "1504.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 2,
+      "gender": "M",
+      "organization_id": "f6ba791e-fe68-3596-bef4-60751db6a60e",
+      "organization_name": "VNA & HOSPICE OF GREATER MILFORD",
+      "patient_id": "10bb8914-0338-90ea-87ff-9231ff231563",
+      "total_base_encounter_cost": "233.89"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "f6ba791e-fe68-3596-bef4-60751db6a60e",
+      "organization_name": "VNA & HOSPICE OF GREATER MILFORD",
+      "patient_id": "0f24196d-4714-8a74-e3f7-19010527f7bb",
+      "total_base_encounter_cost": "137.53"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 43,
+      "gender": "F",
+      "organization_id": "f8918a95-31e8-3ac4-8d12-29ca6080ebda",
+      "organization_name": "BETH ISRAEL DEACONESS HOSPITAL MILTON INC",
+      "patient_id": "e867c605-5382-756c-1d1f-a012fbc8d3b5",
+      "total_base_encounter_cost": "5845.79"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 16,
+      "gender": "M",
+      "organization_id": "f90ef475-defe-363d-a926-573b38f804a2",
+      "organization_name": "PRIMARY CARE FOR ADULTS PLLC",
+      "patient_id": "88deb12c-4d82-d1bc-6298-7cee4e3c3d0d",
+      "total_base_encounter_cost": "2188.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 2,
+      "encounter_count": 9,
+      "gender": "F",
+      "organization_id": "f90ef475-defe-363d-a926-573b38f804a2",
+      "organization_name": "PRIMARY CARE FOR ADULTS PLLC",
+      "patient_id": "16f7e7d8-91f7-81f6-505f-5f94988e8437",
+      "total_base_encounter_cost": "1231.20"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 3,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "f90ef475-defe-363d-a926-573b38f804a2",
+      "organization_name": "PRIMARY CARE FOR ADULTS PLLC",
+      "patient_id": "2f3c8454-b3b8-bab6-0b8a-7c2da8723a62",
+      "total_base_encounter_cost": "136.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 10,
+      "gender": "F",
+      "organization_id": "fa09396a-2926-3b21-ad0c-9f6cabbce0eb",
+      "organization_name": "WOONSOCKET URGENT CARE PC",
+      "patient_id": "abbe7ce8-820b-cb76-8d0c-02fe9d9decb0",
+      "total_base_encounter_cost": "1425.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "F",
+      "organization_id": "fa34d205-5ac2-3ba2-80a4-bef345dc57f5",
+      "organization_name": "MEDFORD VISITING NURSING ASSOCIATION",
+      "patient_id": "65cc56ef-1ffc-bfac-aa6f-fe828e6da128",
+      "total_base_encounter_cost": "137.53"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 6,
+      "gender": "F",
+      "organization_id": "fb4a08b8-57ee-382b-b3cb-43d94f1bb4c0",
+      "organization_name": "STANLEY STREET TREATMENT AND RESOURCES  INC",
+      "patient_id": "dbfd10e4-5882-fd43-1dfe-6b95d943bd1b",
+      "total_base_encounter_cost": "820.80"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "fbd4ccdf-2fdb-3652-9bbe-1ccff886bd34",
+      "organization_name": "CROWN HOME HEALTHCARE MA  INC",
+      "patient_id": "2989e622-947b-9319-2f76-95742872f1ae",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 1,
+      "gender": "M",
+      "organization_id": "fe30f2b4-9bc8-346e-afba-4455d1766545",
+      "organization_name": "KATZMAN FAMILY CENTER FOR LIVING",
+      "patient_id": "fd51467b-6db3-bca2-66fc-f19eeaaa7e33",
+      "total_base_encounter_cost": "146.18"
+    },
+    {
+      "after_death_encounter_count": 0,
+      "cost_rank": 1,
+      "encounter_count": 17,
+      "gender": "F",
+      "organization_id": "ff8a25dd-fd83-30fc-a1ee-66455ec0dd82",
+      "organization_name": "ROOT FAMILY MEDICINE PC",
+      "patient_id": "abbe7ce8-820b-cb76-8d0c-02fe9d9decb0",
+      "total_base_encounter_cost": "2325.60"
+    }
+  ]
+}
