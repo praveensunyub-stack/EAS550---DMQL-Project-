@@ -1,0 +1,101 @@
+{
+  "completed_at_utc": "2026-11-18T17:55:27.659356+00:00",
+  "expected_encounter_count": 3,
+  "expected_failure_test_results": [
+    {
+      "adapter_response": {
+        "_message": "SELECT 1",
+        "code": "SELECT",
+        "rows_affected": 1
+      },
+      "batch_results": null,
+      "compiled": true,
+      "compiled_code": "-- An exact independently supplied count also detects a nonempty but incomplete input.\n-- Full pinned sample: 5059. Tiny valid CI fixture: --vars '{expected_encounter_count: 3}'.\n\n\nselect\n    count(*) as actual_row_count,\n    3 as expected_row_count\nfrom \"eas550_phase2_fixture\".\"analytics\".\"fact_encounters\"\nhaving count(*) <> 3\n    or count(*) = 0\n    or 3 <= 0",
+      "execution_time": 0.11671638488769531,
+      "failures": 1,
+      "message": "Got 1 result, configured to fail if != 0",
+      "relation_name": null,
+      "status": "fail",
+      "thread_id": "Thread-1 (worker)",
+      "timing": [
+        {
+          "completed_at": "2026-11-18T17:55:19.079507Z",
+          "name": "compile",
+          "started_at": "2026-11-18T17:55:19.065694Z"
+        },
+        {
+          "completed_at": "2026-11-18T17:55:19.169911Z",
+          "name": "execute",
+          "started_at": "2026-11-18T17:55:19.083667Z"
+        }
+      ],
+      "unique_id": "test.eas550_phase2.fact_expected_row_count"
+    }
+  ],
+  "intended_failure_observed": true,
+  "invalid_build": {
+    "all_nodes_successful": false,
+    "invocation_id": "3cc272f8-d0d1-4c9d-bab1-17675047dd6d",
+    "model_count": 6,
+    "test_count": 20,
+    "test_statuses": {
+      "test.eas550_phase2.dim_organizations_source_reconciliation": "pass",
+      "test.eas550_phase2.dim_patients_source_reconciliation": "pass",
+      "test.eas550_phase2.fact_business_rules": "pass",
+      "test.eas550_phase2.fact_expected_row_count": "fail",
+      "test.eas550_phase2.fact_source_reconciliation": "pass",
+      "test.eas550_phase2.not_null_dim_organizations_organization_id.8ca9bc4237": "pass",
+      "test.eas550_phase2.not_null_dim_patients_patient_id.594c5a5cb7": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_base_encounter_cost.441985ea01": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_class.7da376b9e2": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_date.49ab9b78b6": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_id.becae53ae9": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_is_after_death.d961fb9ffe": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_organization_id.be1ec39068": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_patient_id.0054b893fd": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_start_time.c3ccfa066f": "pass",
+      "test.eas550_phase2.relationships_fact_encounters_organization_id__organization_id__ref_dim_organizations_.832cba2b8a": "pass",
+      "test.eas550_phase2.relationships_fact_encounters_patient_id__patient_id__ref_dim_patients_.037c965d60": "pass",
+      "test.eas550_phase2.unique_dim_organizations_organization_id.6f5c3bee4c": "pass",
+      "test.eas550_phase2.unique_dim_patients_patient_id.77ebce32b2": "pass",
+      "test.eas550_phase2.unique_fact_encounters_encounter_id.c8020d4532": "pass"
+    }
+  },
+  "invalid_build_exit_code": 1,
+  "invalid_encounter_count": 2,
+  "mutation": "Remove the final encounter CSV record from a temporary copy of the valid fixture.",
+  "original_fixture_edited": false,
+  "passed": true,
+  "removed_encounter_id": "20000000-0000-4000-8000-000000000003",
+  "restored_build": {
+    "all_nodes_successful": true,
+    "invocation_id": "b740d6b2-683b-46d4-850c-9cfc70d3e473",
+    "model_count": 6,
+    "test_count": 20,
+    "test_statuses": {
+      "test.eas550_phase2.dim_organizations_source_reconciliation": "pass",
+      "test.eas550_phase2.dim_patients_source_reconciliation": "pass",
+      "test.eas550_phase2.fact_business_rules": "pass",
+      "test.eas550_phase2.fact_expected_row_count": "pass",
+      "test.eas550_phase2.fact_source_reconciliation": "pass",
+      "test.eas550_phase2.not_null_dim_organizations_organization_id.8ca9bc4237": "pass",
+      "test.eas550_phase2.not_null_dim_patients_patient_id.594c5a5cb7": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_base_encounter_cost.441985ea01": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_class.7da376b9e2": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_date.49ab9b78b6": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_id.becae53ae9": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_is_after_death.d961fb9ffe": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_organization_id.be1ec39068": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_patient_id.0054b893fd": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_start_time.c3ccfa066f": "pass",
+      "test.eas550_phase2.relationships_fact_encounters_organization_id__organization_id__ref_dim_organizations_.832cba2b8a": "pass",
+      "test.eas550_phase2.relationships_fact_encounters_patient_id__patient_id__ref_dim_patients_.037c965d60": "pass",
+      "test.eas550_phase2.unique_dim_organizations_organization_id.6f5c3bee4c": "pass",
+      "test.eas550_phase2.unique_dim_patients_patient_id.77ebce32b2": "pass",
+      "test.eas550_phase2.unique_fact_encounters_encounter_id.c8020d4532": "pass"
+    }
+  },
+  "started_at_utc": "2026-11-18T17:55:12.039197+00:00",
+  "unexpected_unsuccessful_nodes": [],
+  "valid_fixture_restored": true
+}
