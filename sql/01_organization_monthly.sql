@@ -1,4 +1,7 @@
--- Question 1: In what ways does the quantity of encounters and the cost of each encounter vary between different organizations as well as between various UTC calendar months for the year 2026? 
+-- Question 1: In what ways does the quantity of encounters and the 
+-- cost of each encounter vary between different organizations as well as
+-- between various UTC calendar months for the year 2026? 
+
 -- We set the same period to ensure consistent results.
 SELECT
     o.organization_id,
