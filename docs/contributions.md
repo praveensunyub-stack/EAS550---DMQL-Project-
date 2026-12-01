@@ -14,3 +14,11 @@ For our project, we have made sure to keep all encounters as individual records,
 
 We worked all together while implementing and testing Phase 1. We even sought some help from AI during debugging in case we had errors in our code. We looked at the suggested solutions, made the necessary adjustments and re-ran our tests. This has been explained in our docs/[AI_USAGE.md](AI_USAGE.md).
 
+## Phase 2 responsibilities
+
+| Member   | Assigned work                                                                                                                                    | Project files                                                                                                              | Assigned reviewer |
+| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| Praveen  | Setting up dbt and the models, checking that joins preserve visit counts and costs, and maintaining the diagram, run guide  | [Models](../dbt_project/models/) · [Star schema](star_schema.svg)                                                          | Thomas            |
+| Akshitha | Setting up dbt tests and CI, checking that the count test catches a missing visit, and verifying that the test passes after restoring the visit. | [Tests](../dbt_project/tests/) · [Check script](../scripts/phase2_checks.py) · [Workflow](../.github/workflows/phase2.yml) | Praveen           |
+| Thomas   | Checking the three SQL answers, comparing query plans and execution timings, and explaining the results.                                         | [Queries](../sql/) · [Timing script](../scripts/phase2_performance.py) · [Performance note](phase2_performance_note.md)    | Akshitha          |
+
