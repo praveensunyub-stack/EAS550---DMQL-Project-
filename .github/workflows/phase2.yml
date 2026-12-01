@@ -1,0 +1,64 @@
+name: Phase 2 analytical checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phase2-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_DB: eas550_ci
+          POSTGRES_USER: phase2_ci
+          POSTGRES_PASSWORD: phase2_ci_test_only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U phase2_ci -d eas550_ci"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    steps:
+      - name: Check out the tested commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-phase2.txt
+      - name: Install pinned Phase 1 and Phase 2 dependencies
+        run: python -m pip install -r requirements.txt -r requirements-phase2.txt
+      - name: Lint SQL and test an isolated PostgreSQL fixture
+        run: >-
+          python -m scripts.phase2_checks
+          --dataset fixture
+          --target ci
+          --initialize-source
+          --demonstrate-failure
+          --output-dir evidence/phase2/ci
+      - name: Retain checks and deliberate failure evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase2-evidence-${{ github.sha }}
+          path: evidence/phase2/ci/
+          if-no-files-found: warn
+          retention-days: 30
