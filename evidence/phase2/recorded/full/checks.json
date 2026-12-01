@@ -1,0 +1,96 @@
+{
+  "team_note": "The recorded covered 5,059 encounters. All six dbt models built successfully and all 20 tests passed.",
+  "reproduction": {
+    "working_directory": ".",
+    "path_note": "Run the commands from the repository root. Directory paths in this copy have been converted to repository-relative paths for reproducibility and are not the original recorded paths. The run ID, timings and results are unchanged from the supplied run."
+  },
+  "baseline_build": {
+    "all_nodes_successful": true,
+    "invocation_id": "1fa9519c-9786-4b42-a635-39321300ab28",
+    "model_count": 6,
+    "test_count": 20,
+    "test_statuses": {
+      "test.eas550_phase2.dim_organizations_source_reconciliation": "pass",
+      "test.eas550_phase2.dim_patients_source_reconciliation": "pass",
+      "test.eas550_phase2.fact_business_rules": "pass",
+      "test.eas550_phase2.fact_expected_row_count": "pass",
+      "test.eas550_phase2.fact_source_reconciliation": "pass",
+      "test.eas550_phase2.not_null_dim_organizations_organization_id.8ca9bc4237": "pass",
+      "test.eas550_phase2.not_null_dim_patients_patient_id.594c5a5cb7": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_base_encounter_cost.441985ea01": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_class.7da376b9e2": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_date.49ab9b78b6": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_encounter_id.becae53ae9": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_is_after_death.d961fb9ffe": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_organization_id.be1ec39068": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_patient_id.0054b893fd": "pass",
+      "test.eas550_phase2.not_null_fact_encounters_start_time.c3ccfa066f": "pass",
+      "test.eas550_phase2.relationships_fact_encounters_organization_id__organization_id__ref_dim_organizations_.832cba2b8a": "pass",
+      "test.eas550_phase2.relationships_fact_encounters_patient_id__patient_id__ref_dim_patients_.037c965d60": "pass",
+      "test.eas550_phase2.unique_dim_organizations_organization_id.6f5c3bee4c": "pass",
+      "test.eas550_phase2.unique_dim_patients_patient_id.77ebce32b2": "pass",
+      "test.eas550_phase2.unique_fact_encounters_encounter_id.c8020d4532": "pass"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "python.exe",
+        "-m",
+        "sqlfluff",
+        "lint",
+        "sql/",
+        "--dialect",
+        "postgres"
+      ],
+      "elapsed_seconds": 2.078,
+      "exit_code": 0,
+      "log": "sqlfluff.log",
+      "name": "sqlfluff"
+    },
+    {
+      "command": [
+        "dbt.exe",
+        "--no-use-colors",
+        "--no-partial-parse",
+        "build",
+        "--project-dir",
+        "./dbt_project",
+        "--profiles-dir",
+        "./dbt_project",
+        "--target",
+        "dev",
+        "--vars",
+        "{\"expected_encounter_count\": 5059}"
+      ],
+      "elapsed_seconds": 8.672,
+      "exit_code": 0,
+      "log": "baseline_dbt_build.log",
+      "name": "baseline_dbt_build"
+    },
+    {
+      "command": [
+        "dbt.exe",
+        "--no-use-colors",
+        "--no-partial-parse",
+        "docs",
+        "generate",
+        "--project-dir",
+        "./dbt_project",
+        "--profiles-dir",
+        "./dbt_project",
+        "--target",
+        "dev",
+        "--vars",
+        "{\"expected_encounter_count\": 5059}"
+      ],
+      "elapsed_seconds": 7.063,
+      "exit_code": 0,
+      "log": "dbt_docs_generate.log",
+      "name": "dbt_docs_generate"
+    }
+  ],
+  "completed_at_utc": "2026-11-18T17:54:59.288131+00:00",
+  "dataset": "full",
+  "docs": {
+    "catalog_model_count": 6,
