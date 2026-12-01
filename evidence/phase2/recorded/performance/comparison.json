@@ -1,0 +1,273 @@
+{
+  "baseline": {
+    "execution_ms": [
+      2.258,
+      2.717,
+      1.871,
+      1.382,
+      1.523
+    ],
+    "first_plan_nodes": [
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 248.0,
+        "Node Type": "Aggregate",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 16,
+        "Shared Read Blocks": 66,
+        "depth": 0
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Node Type": "Sort",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 16,
+        "Shared Read Blocks": 66,
+        "depth": 1
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Join Type": "Inner",
+        "Node Type": "Hash Join",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 16,
+        "Shared Read Blocks": 66,
+        "depth": 2
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Node Type": "Seq Scan",
+        "Plan Rows": 363,
+        "Relation Name": "fact_encounters",
+        "Rows Removed by Filter": 4693,
+        "Shared Hit Blocks": 12,
+        "Shared Read Blocks": 66,
+        "depth": 3
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 267.0,
+        "Node Type": "Hash",
+        "Plan Rows": 267,
+        "Shared Hit Blocks": 4,
+        "Shared Read Blocks": 0,
+        "depth": 3
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 267.0,
+        "Node Type": "Seq Scan",
+        "Plan Rows": 267,
+        "Relation Name": "dim_organizations",
+        "Shared Hit Blocks": 4,
+        "Shared Read Blocks": 0,
+        "depth": 4
+      }
+    ],
+    "max_execution_ms": 2.717,
+    "mean_execution_ms": 1.9502,
+    "median_execution_ms": 1.871,
+    "min_execution_ms": 1.382,
+    "planning_ms": [
+      0.087,
+      0.078,
+      0.137,
+      0.098,
+      0.08
+    ]
+  },
+  "baseline_result_sha256": "3fdf436030de995486b1ec66c95b63d0be38b72a34a2faee1ad6bc03fe01bcef",
+  "baseline_sizes": [
+    {
+      "analyzed_rows": 267,
+      "heap_bytes": 32768,
+      "index_bytes": 0,
+      "relation": "dim_organizations",
+      "total_bytes": 40960
+    },
+    {
+      "analyzed_rows": 111,
+      "heap_bytes": 8192,
+      "index_bytes": 0,
+      "relation": "dim_patients",
+      "total_bytes": 16384
+    },
+    {
+      "analyzed_rows": 5059,
+      "heap_bytes": 638976,
+      "index_bytes": 0,
+      "relation": "fact_encounters",
+      "total_bytes": 647168
+    }
+  ],
+  "completed_at_utc": "2026-11-18T17:58:07.661059+00:00",
+  "equal_query_results": true,
+  "excluded_warmups_per_version": 1,
+  "fact_rows": 5059,
+  "fact_sha256_after": "5ddece8558ae3e83f1847826af7ba831363cf1224948f2a8d6c00e82f61dc7a0",
+  "fact_sha256_before": "5ddece8558ae3e83f1847826af7ba831363cf1224948f2a8d6c00e82f61dc7a0",
+  "index_sql": "CREATE INDEX phase2_trial_encounter_date_idx ON analytics.fact_encounters (encounter_date)",
+  "indexed": {
+    "execution_ms": [
+      1.897,
+      1.523,
+      1.548,
+      1.554,
+      1.566
+    ],
+    "first_plan_nodes": [
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 248.0,
+        "Node Type": "Aggregate",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 3,
+        "Shared Read Blocks": 66,
+        "depth": 0
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Node Type": "Sort",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 3,
+        "Shared Read Blocks": 66,
+        "depth": 1
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Join Type": "Inner",
+        "Node Type": "Hash Join",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 3,
+        "Shared Read Blocks": 66,
+        "depth": 2
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Node Type": "Bitmap Heap Scan",
+        "Plan Rows": 363,
+        "Relation Name": "fact_encounters",
+        "Shared Hit Blocks": 3,
+        "Shared Read Blocks": 62,
+        "depth": 3
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 366.0,
+        "Index Name": "phase2_trial_encounter_date_idx",
+        "Node Type": "Bitmap Index Scan",
+        "Plan Rows": 363,
+        "Shared Hit Blocks": 2,
+        "Shared Read Blocks": 1,
+        "depth": 4
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 267.0,
+        "Node Type": "Hash",
+        "Plan Rows": 267,
+        "Shared Hit Blocks": 0,
+        "Shared Read Blocks": 4,
+        "depth": 3
+      },
+      {
+        "Actual Loops": 1,
+        "Actual Rows": 267.0,
+        "Node Type": "Seq Scan",
+        "Plan Rows": 267,
+        "Relation Name": "dim_organizations",
+        "Shared Hit Blocks": 0,
+        "Shared Read Blocks": 4,
+        "depth": 4
+      }
+    ],
+    "max_execution_ms": 1.897,
+    "mean_execution_ms": 1.6176,
+    "median_execution_ms": 1.554,
+    "min_execution_ms": 1.523,
+    "planning_ms": [
+      0.137,
+      0.125,
+      0.107,
+      0.108,
+      0.097
+    ]
+  },
+  "indexed_result_sha256": "3fdf436030de995486b1ec66c95b63d0be38b72a34a2faee1ad6bc03fe01bcef",
+  "indexed_sizes": [
+    {
+      "analyzed_rows": 267,
+      "heap_bytes": 32768,
+      "index_bytes": 0,
+      "relation": "dim_organizations",
+      "total_bytes": 40960
+    },
+    {
+      "analyzed_rows": 111,
+      "heap_bytes": 8192,
+      "index_bytes": 0,
+      "relation": "dim_patients",
+      "total_bytes": 16384
+    },
+    {
+      "analyzed_rows": 5059,
+      "heap_bytes": 638976,
+      "index_bytes": 122880,
+      "relation": "fact_encounters",
+      "total_bytes": 770048
+    }
+  ],
+  "method": "Same connection and repeatable-read snapshot; share locks prevent table writes. One warm-up per version, then baseline-first measured runs; caches are not flushed. Trial index rolled back.",
+  "order": [
+    "baseline",
+    "indexed"
+  ],
+  "passed": true,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "postgresql": "PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit",
+  "python": "3.12.14",
+  "queries": {
+    "01_organization_monthly.sql": {
+      "result_sha256": "3fdf436030de995486b1ec66c95b63d0be38b72a34a2faee1ad6bc03fe01bcef",
+      "row_count": 248
+    },
+    "02_class_cost_duration.sql": {
+      "result_sha256": "51e2980dd4eb7033a62ca72e7290a61a5fc70ad3ae391a2cf2756b648a10bffc",
+      "row_count": 19
+    },
+    "03_patient_cost_ranking.sql": {
+      "result_sha256": "c6a0292a163e23c362617295cdfae8cabdea2eb824cffbc2f73ed96468e9dd03",
+      "row_count": 340
+    }
+  },
+  "query": "sql/01_organization_monthly.sql",
+  "repetitions_per_version": 5,
+  "setting_units": {
+    "effective_cache_size": "8kB",
+    "shared_buffers": "8kB",
+    "work_mem": "kB"
+  },
+  "settings": {
+    "effective_cache_size": "524288",
+    "jit": "on",
+    "max_parallel_workers_per_gather": "2",
+    "random_page_cost": "4",
+    "seq_page_cost": "1",
+    "shared_buffers": "50",
+    "work_mem": "4096"
+  },
+  "sql_sha256": {
+    "01_organization_monthly.sql": "b850d71827d7eb7018f29d6bcdd62b6ecf5b724dca1ad516fb7f15e9ef102f77",
+    "02_class_cost_duration.sql": "5886ec60be661bb30cd561fc6ea44b56124c5d511957b80f0e57330e4853faf1",
+    "03_patient_cost_ranking.sql": "8263b901e845b448a68125047f553f1d1073679be70fb8afbae23eabe9ac2a82"
+  },
+  "started_at_utc": "2026-11-18T17:58:06.918668+00:00",
+  "trial_index_removed": true,
+  "unchanged_fact_data": true
+}
