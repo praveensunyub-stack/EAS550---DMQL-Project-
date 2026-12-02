@@ -6,6 +6,17 @@ To analyze the number of patient visits per organization, the cost per visit, an
 
 Three dbt staging views were created based on our Phase 1 tables. Each row of `analytics.fact_encounters` table refers to a single encounter, with an `encounter_id` assigned to it. The `dim_patients` table is joined on `patient_id` and `dim_organizations` table is joined on `organization_id`. Each of these two tables contains only one row per `id`. So, every encounter will be considered once after the joins are performed. The base cost in US dollars and duration in seconds are calculated. Duration is NULL if stop time is unknown. [Star schema](docs/star_schema.svg)
 
+Our staging views keep the column names and types unchanged because Phase 1 already
+renamed the columns to snake_case, cast them (UUID, TIMESTAMPTZ, NUMERIC(14,2)) and
+validated them during ingestion. The staging layer gives dbt one stable interface to the
+source schema without repeating that cleaning.
+
+We prevent fanout because both dimensions are unique on their join key (tested with
+`unique` and `not_null`), and the fact table joins to each dimension only through that key.
+`fact_source_reconciliation` checks that the fact table matches the source encounters exactly,
+and `fact_expected_row_count` checks that it has 5,059 rows, so a duplicated or missing visit
+fails the build.
+
 ## Run on Windows
 
 The project was developed using Python 3.12.14 and PostgreSQL 18.6. In order to re-run the project, one should open PowerShell from the main folder of the repository and have both phase files within the same folder. Additionally, one needs to add `createdb` and `psql` to `PATH` and set the port and username depending on one’s PostgreSQL settings. Two new local databases need to be created.
