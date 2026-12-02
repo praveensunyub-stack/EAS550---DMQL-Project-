@@ -1,8 +1,8 @@
 {
-  "team_note": "The recorded covered 5,059 encounters. All six dbt models built successfully and all 20 tests passed.",
+  "team_note": "The recorded local Windows run covered 5,059 encounters. All six dbt models built successfully and all 20 tests passed.",
   "reproduction": {
     "working_directory": ".",
-    "path_note": "Run the commands from the repository root. Directory paths in this copy have been converted to repository-relative paths for reproducibility and are not the original recorded paths. The run ID, timings and results are unchanged from the supplied run."
+    "path_note": "Run the commands from the repository root. Directory paths in this copy have been converted to repository-relative paths for reproducibility and are not the original recorded paths. The run ID, timings and results are unchanged from the supplied local Windows run."
   },
   "baseline_build": {
     "all_nodes_successful": true,
@@ -94,3 +94,33 @@
   "dataset": "full",
   "docs": {
     "catalog_model_count": 6,
+    "catalog_path": "dbt_project/target/catalog.json",
+    "catalog_source_count": 3,
+    "generated": true,
+    "serve_command": "dbt docs serve --project-dir ./dbt_project --profiles-dir ./dbt_project"
+  },
+  "expected_encounter_count": 5059,
+  "failure_demonstration": {
+    "requested": false
+  },
+  "packages": {
+    "SQLAlchemy": "2.0.44",
+    "dbt-core": "1.10.13",
+    "dbt-postgres": "1.9.1",
+    "pandas": "3.0.1",
+    "psycopg": "3.2.12",
+    "sqlfluff": "3.5.0"
+  },
+  "passed": true,
+  "platform": "Windows",
+  "python": "3.12.14",
+  "source_initialization_requested": true,
+  "source_initialized": true,
+  "source_row_counts": {
+    "encounters": 5059,
+    "organizations": 267,
+    "patients": 111
+  },
+  "started_at_utc": "2026-11-18T17:54:40.225106+00:00",
+  "target": "dev"
+}
