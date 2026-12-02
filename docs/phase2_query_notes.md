@@ -8,7 +8,7 @@ We classified the visits in 2026 according to organisation ID and the month duri
 
 ## What was the average cost and length of a visit by class and gender?
 
-For the calculation of average cost, all the visits were included but for the average duration, only visits which had stop time were included. There were a total of 1,427 ambulatory visits for patients with gender as `F` which had an average cost of **$108.77 per visit** and average duration of **71.64 minutes**. In all, there are 19 classes with a total number of 5,059 visits and total base cost is $609,964.59.
+For the calculation of average cost, all the visits were included but for the average duration, only visits which had stop time were included. There were a total of 1,427 ambulatory visits for patients with gender as `F` which had an average cost of **$108.77 per visit** and average duration of **71.64 minutes**. In all, there are 10 encounter classes, giving 19 class and gender rows with 5,059 visits and total base cost is $609,964.59.
 
 ## Which patients had the highest total visit costs at each organisation?
 
