@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="495" viewBox="0 0 1200 495" role="img" aria-labelledby="title description">
+  <title id="title">Patient visit application architecture</title>
+  <desc id="description">The owner loads the Synthea subset into three normalized source tables and builds the dbt mart. A browser sends an HTTPS request to FastAPI on Render. A separate read-only PostgreSQL role runs bound SQL on the three mart tables in Neon and the API returns JSON. The same design runs against local PostgreSQL.</desc>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#17333b}.heading{font-size:30px;font-weight:700}.lane{font-size:16px;letter-spacing:.6px;font-weight:700;fill:#32635a}.label{font-size:21px;font-weight:700}.detail{font-size:16px;fill:#38545a}.note{font-size:16px;fill:#42605d}.node{fill:#fff;stroke:#aabfb5;stroke-width:1.5}.mart{fill:#e5f3ec;stroke:#267968;stroke-width:2}.edge{fill:none;stroke:#2d7467;stroke-width:2.5;marker-end:url(#arrow)}
+  </style>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#2d7467"/></marker></defs>
+  <rect width="1200" height="495" rx="14" fill="#f6f8f5"/>
+  <text x="34" y="48" class="heading">How a visit reaches the API</text>
+  <text x="34" y="98" class="lane">DATA LOAD · OWNER CONNECTION</text>
+  <text x="34" y="303" class="lane">ANALYTICAL REQUEST · READER CONNECTION</text>
+  <path d="M271 173 H331" class="edge"/><path d="M565 173 H624" class="edge"/><path d="M842 173 H910" class="edge"/>
+  <path d="M1041 226 V317" class="edge"/><text x="1053" y="276" class="note">builds</text>
+  <path d="M271 377 H331" class="edge"/><path d="M565 377 H624" class="edge"/><path d="M842 377 H910" class="edge"/>
+  <g transform="translate(34 122)"><rect width="235" height="102" rx="10" class="node"/><text x="15" y="31" class="label">Synthea subset</text><text x="15" y="60" class="detail">3 selected CSVs</text><text x="15" y="83" class="detail">5,059 encounter IDs</text></g>
+  <g transform="translate(339 122)"><rect width="224" height="102" rx="10" class="node"/><text x="15" y="31" class="label">Python loader</text><text x="15" y="60" class="detail">Pandas validation</text><text x="15" y="83" class="detail">SQLAlchemy transaction</text></g>
+  <g transform="translate(632 122)"><rect width="208" height="102" rx="10" class="node"/><text x="15" y="31" class="label">Source tables</text><text x="15" y="60" class="detail">patients · organizations</text><text x="15" y="83" class="detail">encounters</text></g>
+  <g transform="translate(918 122)"><rect width="246" height="102" rx="10" class="node"/><text x="15" y="31" class="label">dbt build</text><text x="15" y="60" class="detail">3 staging views</text><text x="15" y="83" class="detail">models and data tests</text></g>
+  <g transform="translate(34 326)"><rect width="235" height="102" rx="10" class="node"/><text x="15" y="31" class="label">Browser or client</text><text x="15" y="60" class="detail">Swagger /docs</text><text x="15" y="83" class="detail">GET request with filters</text></g>
+  <g transform="translate(339 326)"><rect width="224" height="102" rx="10" class="node"/><text x="15" y="31" class="label">FastAPI on Render</text><text x="15" y="60" class="detail">Validates parameters</text><text x="15" y="83" class="detail">Returns typed JSON</text></g>
+  <g transform="translate(632 326)"><rect width="208" height="102" rx="10" class="node"/><text x="15" y="31" class="label">Reader connection</text><text x="15" y="60" class="detail">eas550_reader</text><text x="15" y="83" class="detail">Bound SQL over TLS</text></g>
+  <g transform="translate(918 326)"><rect width="246" height="102" rx="10" class="mart"/><text x="15" y="31" class="label">Analytics mart</text><text x="15" y="60" class="detail">fact_encounters</text><text x="15" y="83" class="detail">2 dimensions</text></g>
+  <text x="34" y="466" class="note">The hosted service uses HTTPS and connects to Neon over TLS. Our local build connects to PostgreSQL on the laptop.</text>
+</svg>
