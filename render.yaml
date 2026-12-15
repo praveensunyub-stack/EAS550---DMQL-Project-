@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: eas550-visits
+    runtime: python
+    plan: free
+    region: ohio
+    autoDeployTrigger: "off"
+    buildCommand: python -m pip install -r requirements-phase3.txt
+    startCommand: python -m uvicorn visit_api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.16
+      - key: APP_DB_HOST
+        sync: false
+      - key: APP_DB_ROOT_CERT
+        value: /etc/ssl/certs/ca-certificates.crt
+      - key: APP_DB_NAME
+        sync: false
+      - key: APP_DB_PASSWORD
+        sync: false
