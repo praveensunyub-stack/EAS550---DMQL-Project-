@@ -1,130 +1,136 @@
-# EAS 550 Phase 1 Synthea Relational Foundation
+# EAS 550 | Patient visits and costs
 
-**Team:** Praveen, Akshitha, and Thomas
+In this project, we used PostgreSQL, dbt and FastAPI to check the number of patient visits, cost and visit duration across different organisations.
 
-For Phase 1 project, we have written the Python script for loading and validating the data available in the following three PostgreSQL tables:Patients, Organizations,Encounters. We are utilizing the original encounter IDs for this particular project. The selected columns provide information to calculate the number of encounters per class/organization, base encounter costs, and duration. In Phase 1, we are focusing on the above three source tables only.
+[Open our app](https://eas550-visits.onrender.com/docs) · [Run locally](#run-on-windows) · [Integration notes](docs/integration_notes.md) · [Team contributions](docs/contributions.md)
 
-## Source data and relational design
+## API requests and findings
 
-We took the dataset provided via our professor’s link for the Synthea. We retained all rows in patients.csv, organizations.csv, and encounters.csv but selected only the needed columns.
+Open `GET /visits/monthly` in Swagger and click **Try it out**. Give the month value as `1` for January and click **Execute**. After that, change the month value to `12` and run it once again. If the app is not used for some time, it may take around one minute to start.
 
-| Table | Rows |
-| --- | ---: |
-| Patients | 111 |
-| Organizations | 267 |
-| Encounters | 5,059 |
+| Question | Try the request | What we found |
+| --- | --- | --- |
+| How many patient visits were there in January and December 2026? | [January](https://eas550-visits.onrender.com/visits/monthly?month=1) and [December](https://eas550-visits.onrender.com/visits/monthly?month=12) | In January, there were 29 visits across 20 organisations with a total cost of $3,321.22. There were no visits in December, so we got HTTP 200 with an empty list `[]`. |
+| How does the cost and visit duration differ based on visit class and gender? | [Ambulatory visits](https://eas550-visits.onrender.com/visits/by-class?encounter_class=ambulatory) | For patients recorded as F, the average cost was $108.77 and duration was 71.64 minutes. For M, the average cost was $104.80 and duration was 86.75 minutes. |
+| Which patient had the highest total base cost in one organisation? | [Top rank at Le & Chang](https://eas550-visits.onrender.com/patients/cost-ranks?organization_id=01bde980-bf89-3138-8912-7360dff33247&top=1) | The highest total cost we got was $285.16 from two visits. If patients have the same total cost, they will get the same rank. |
 
-There is no filtering of data by date nor any random selection of rows. There are 111 patients and 232 organizations related to encounters. 35 organizations have no encounters, but those are kept as valid records. The small dataset was saved in data/phase1_subset.zip file containing 15 selected columns from 3 CSV files. Subset manifest consists of information about selected columns, number of rows in each table, hashes of original files and hashes of subsets. Source data were verified on November 12, 2026, but we don’t know the version of the simulator or the original publishing date.
+We counted every visit only once. All the cost values are base costs in US dollars. For calculating the average duration, we considered only the visits which had a stop time. The last month having visits in 2026 was October, so the full year data is not available.
 
-UUID is the primary key in each table. Every encounter is related to one patient and one organization through foreign keys. One patient and one organization may be related to many encounters or even have no encounters at all. When the same patient visits the same organization more than once, each visit is recorded as a new row. Empty death date and stop time values are allowed, NUMERIC(14,2) was used for storing the precise base encounter cost.
+## Data and design
 
-The (([docs/erd.svg](https://github.com/praveensunyub-stack/EAS550---DMQL-Project-/blob/main/docs/erd.md))) displays the relationship between our tables. Our (docs/design_note.md) describes functional dependencies, 3NF, database constraints, and exceptions. The schema.sql file will create our tables and indexes when it runs in an empty database.
+For this project, we used the [Synthea sample](data/phase1_subset.zip) which was given as part of our course. [MITRE allows unrestricted use of this synthetic data](https://synthetichealth.github.io/synthea/). We kept all the rows from the given dataset and selected only [15 columns](data/subset_manifest.json). Whatever results we got are based on this sample data only.
 
-Our data source is Synthea, a synthetic patient generator by The MITRE Corporation. We used its [CSV dictionary](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) to identify the column names. The data is synthetic, so our results only demonstrate how the database works and are not clinical conclusions.
+![How our API reads the PostgreSQL tables](docs/phase3_architecture.svg)
 
-## Setup and execution
+- **Phase 1.** We loaded 111 patients, 267 organisations and 5,059 encounters into the database. Every encounter has its own ID and is connected to one patient and one organisation. [ER diagram](docs/erd.svg) · [Schema](schema.sql) · [Design note](docs/design_note.md)
+- **Phase 2.** In this phase, we created three staging views, two dimension tables and one fact table. Each row in `fact_encounters` is one patient visit and is connected to one patient and one organisation. [Star schema](docs/star_schema.svg) · [dbt tests and SQL commands](README_PHASE2.md) · [Query plans](docs/phase2_performance_note.md)
+- **Phase 3.** We created a [FastAPI app](visit_api.py) which runs the [three SQL queries](sql/) on Neon PostgreSQL. We are passing the filter values as SQL parameters. For database connection, the app uses TLS and a [read-only login](scripts/phase3_reader.sql) to access the three reporting tables.
 
-For the program to work, Python 3.12 and PostgreSQL must be installed on the local system. The `createdb` and `psql` commands must be available in the PATH environment variable. All commands must be executed from the project root directory, which contains the `schema.sql` file. In our setup, we used Python 3.12.14, PostgreSQL 18.6, Pandas 3.0.1, SQLAlchemy 2.0.44, and psycopg 3.2.12 on Windows.
+## Run on Windows
 
-Now, set up the Python virtual environment and then install the necessary packages:
+We used Python 3.12, PostgreSQL 18.6 and OpenSSL which comes with Git for Windows. First, add PostgreSQL tools to `PATH`. Open PowerShell from the project repository folder. Set all the required variables in the same PowerShell window. The variable names are given in [`.env.example`](.env.example). Do not keep any passwords in Git.
 
-```powershell
+~~~powershell
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-phase2.txt -r requirements-phase3.txt
+~~~
 
-We now have to configure the PostgreSQL connection settings for our system. Host, port, and user name may vary as per the PostgreSQL installation. Password will be supplied at the prompt:
+### 1. Start PostgreSQL
 
-```powershell
+Take a new folder and use a port which is not already in use. Give the owner password when `initdb` asks for it.
+
+~~~powershell
+$pgdir = Join-Path $env:LOCALAPPDATA 'EAS550-Phase3-PG'
+initdb -D $pgdir -U eas550_owner --auth=scram-sha-256 --encoding=UTF8 --pwprompt
+$openssl = Join-Path $env:ProgramFiles 'Git\usr\bin\openssl.exe'
+& $openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 30 -subj '/CN=localhost' -addext 'subjectAltName=DNS:localhost,IP:127.0.0.1' -keyout "$pgdir\server.key" -out "$pgdir\server.crt"
+pg_ctl -D $pgdir -l "$pgdir\server.log" -o "-p 55432 -c listen_addresses=127.0.0.1 -c ssl=on" -w start
+~~~
+
+### 2. Load the data and build the reports
+
+Create a new database for the project. If any command fails, do not continue with the next command. The data loader replaces the existing source rows. First, enter the owner password and in the last step, give a different password for `eas550_reader`.
+
+~~~powershell
+$env:PGHOST = '127.0.0.1'
+$env:PGPORT = '55432'
+$env:PGDATABASE = 'eas550_visits'
+$env:PGUSER = 'eas550_owner'
+$env:PGSSLMODE = 'verify-full'
+$env:PGSSLROOTCERT = "$pgdir\server.crt"
+$env:PGPASSWORD = [System.Net.NetworkCredential]::new('', (Read-Host 'Owner password' -AsSecureString)).Password
+createdb -w -h $env:PGHOST -p $env:PGPORT -U $env:PGUSER $env:PGDATABASE
+.\.venv\Scripts\python.exe -m scripts.phase2_checks --dataset full --initialize-source --output-dir evidence/phase2/reproduced/phase3-full
+psql -X -v ON_ERROR_STOP=1 -f scripts/phase3_reader.sql
+psql -X -c '\password eas550_reader'
+~~~
+
+If we are running the build again, there is no need to run `createdb`. Remove `--initialize-source` and give a new output folder. Once dbt finishes rebuilding the tables, run the reader script again.
+
+### 3. Start and test the API
+
+Give the reader password when it asks for the password.
+
+~~~powershell
+$env:APP_DB_HOST = $env:PGHOST
+$env:APP_DB_PORT = $env:PGPORT
+$env:APP_DB_NAME = $env:PGDATABASE
+$env:APP_DB_ROOT_CERT = $env:PGSSLROOTCERT
+$env:APP_DB_PASSWORD = [System.Net.NetworkCredential]::new('', (Read-Host 'Reader password' -AsSecureString)).Password
+Remove-Item Env:PGPASSWORD
+.\.venv\Scripts\python.exe -m uvicorn visit_api:app --host 127.0.0.1 --port 8000
+~~~
+
+Open [local Swagger](http://127.0.0.1:8000/docs) to access the API. For running the check, open another PowerShell window from the same project folder and run the below command.
+
+~~~powershell
+.\.venv\Scripts\python.exe -m scripts.check_phase3 --base-url http://127.0.0.1:8000
+~~~
+
+To stop the API, press Ctrl+C. For stopping the local database, run `pg_ctl -D $pgdir -m fast -w stop` in the first PowerShell window.
+
+## Run Phase 1 separately
+
+For running the [two-load check](src/run_acceptance.py), we need a new database and a new output folder. Once the packages are installed, open a new PowerShell window from the project folder. Give your local PostgreSQL port and username. In the below example, we used port 5432.
+
+~~~powershell
 $env:PGHOST = '127.0.0.1'
 $env:PGPORT = '5432'
 $env:PGDATABASE = 'eas550_phase1'
 $env:PGUSER = 'postgres'
 $env:PGSSLMODE = 'disable'
 $env:PGPASSWORD = [System.Net.NetworkCredential]::new('', (Read-Host 'Local PostgreSQL password' -AsSecureString)).Password
-```
-
-The Python code uses environment variables for the database connection configuration. It does not parse .env file automatically. The .env.example file contains the name of the environment variables without any value, and .gitignore is utilized to prevent pushing the real environment files. The above SSL configuration was used for our local PostgreSQL server. In case of a remote server, the corresponding TLS configurations should be made.
-
-Now that you have configured the connection, created an empty database, and prepared the needed data, let us conduct the acceptance tests:
-
-```powershell
 createdb -h $env:PGHOST -p $env:PGPORT -U $env:PGUSER $env:PGDATABASE
 .\.venv\Scripts\python.exe -m src.prepare_data --bundled --out data/raw
-.\.venv\Scripts\python.exe -m src.run_acceptance --data-dir data/raw --manifest data/subset_manifest.json --output-dir evidence/reproduced
-```
+.\.venv\Scripts\python.exe -m src.run_acceptance --data-dir data/raw --manifest data/subset_manifest.json --output-dir evidence/reproduced/phase1
+~~~
 
-If the database is already made and is empty, then we can skip the step of making the database using `createdb` command. Acceptance program requires the source schema to be absent, and also the output folder must be empty or doesn’t exist yet. If you wish to run an acceptance test again, then you require to make a new database and also a new evidence folder. If the tables are present already, then you can use the following commands to reload.
+Initially, we checked three sample visits. After that, we compared both the full data loads. The keys, row hashes, cost and duration were matching in both loads. [Verification](evidence/recorded/verify2.json) · [Rerun comparison](evidence/recorded/rerun_comparison.json)
 
-Firstly, the acceptance program creates the tables, loads the small test data from tests/fixtures/valid/ and checks for the result. Then it loads the full selected dataset twice and compares both of the results. Small test data contains 2 patients, 2 organizations and 3 encounters where one of the encounter has no stop time. In case of successful execution, then you will see:
+## Local verification on 7 December 2026
 
-```text
-PASS: small fixture, full source load, source-to-database reconciliation, and unchanged rerun.
-```
+We did the local testing on Windows laptop. For checking whether the API is reading the updated data, we changed one cost value in a separate test database. The total cost shown by the API changed from $126 to $127. After putting back the original value, the total again came to $126. We also checked the reader permissions, and PostgreSQL did not allow the reader to modify the data. When we stopped the database, the API gave HTTP 503 without showing any database connection details.
 
-Test report files are stored in evidence/reproduced/. Any failed test would result in a non-zero exit code.
+## Deployment and checks
 
-## Validation and safe reruns
+For hosting the database, we used Neon and for hosting our FastAPI app, we used the Render Free plan. [Deployment notes](docs/integration_notes.md#12-december-2026--deployment-checks)
 
-Our reading process utilizes Pandas to load the CSV data as strings before transforming them into UUIDs, dates, timestamp with timezone, and Decimal values. Our validation process covers the necessary columns, IDs, duplicate rows, patient and organization IDs references, dates, and cost. The empty optional values will become null. Any additional space, case differences between UUID letters, and uppercases for encounter classes will be fixed and reported. In case of duplicate rows with the same selected data, the first record will be kept. If the same ID is associated with the different data, all the rows with the same ID will be rejected. If the encounter belongs to the patient or organization which is invalid, then the encounter will be rejected.
+1. For setting up a new Neon database, use the direct host, port `5432` and the owner login. Set `PGSSLMODE` as `verify-full` and give the trusted CA certificate file in `PGSSLROOTCERT`. Run the build command and both `psql` commands mentioned in step 2 with a new output folder.
+2. In Render, create a Blueprint using [`render.yaml`](render.yaml). Set `APP_DB_HOST`, `APP_DB_NAME` and `APP_DB_PASSWORD` with the Neon host, database name and reader password.
+3. Run the [API checks](scripts/check_phase3.py) using the public app address. We also have a [GitHub workflow](.github/workflows/phase2.yml) which checks SQL and dbt separately.
 
-The loading reports include the total number of input rows, the number of accepted rows, corrected rows, and rejected rows. It also provides the reasons for rejection, source row numbers, expected null values, and warning IDs. There could be several issues for one row, so the total number of reasons for rejection might be greater than the total number of rejected rows.
+<!-- hosted-check:start -->
+**Public API** · [Swagger](https://eas550-visits.onrender.com/docs) · [Database health](https://eas550-visits.onrender.com/health) · [January visits](https://eas550-visits.onrender.com/visits/monthly?month=1)
 
-The reload of the data using SQLAlchemy will happen in one transaction, where we delete the encounters and the patients and organizations. Then, we insert the patients and organizations and the encounters. It won’t affect the existing tables, constraints, and indexes. We also have an advisory lock to prevent multiple loaders from running at the same time. While the load process is going on, no other process should perform any action on the source schema. All changes will be reverted if there is an error with any of the database actions. Also, we halt the reload process before removing the existing data if there is any accepted table that is empty.
+We tested the hosted app https://eas550-visits.onrender.com on 15 December 2026 at 09:01 UTC. Swagger, OpenAPI and the health check gave HTTP 200. From PostgreSQL, we also confirmed that the connection was read-only, using TLS and the `eas550_reader` login.
 
-To reload the data in an existing Phase 1 database, we can use the following commands:
+All three reports passed the checks. For January, we got 20 groups with a total of 29 visits. For December, we got an empty list as there were no visits. The class report covered 5,059 visits and the ranking report gave 340 pairs. We also checked invalid inputs, unknown routes and unsupported methods. These checks passed as well.
 
-```powershell
-.\.venv\Scripts\python.exe -m src.ingest_data --data-dir data/raw --manifest data/subset_manifest.json --report evidence/manual/load1.json
-.\.venv\Scripts\python.exe -m src.verify_ingestion --data-dir data/raw --report evidence/manual/verify1.json
-.\.venv\Scripts\python.exe -m src.ingest_data --data-dir data/raw --manifest data/subset_manifest.json --report evidence/manual/load2.json
-.\.venv\Scripts\python.exe -m src.verify_ingestion --data-dir data/raw --report evidence/manual/verify2.json --compare evidence/manual/verify1.json
-```
+To run the same check again, use `python -m scripts.check_phase3 --base-url https://eas550-visits.onrender.com`.
+<!-- hosted-check:end -->
 
-If we need to retain our previous reports, we can create another folder for our new reports. Verification works on the basis of checking the database through a snapshot and comparing it with the input validated data. The checks are done against row count, primary key, selected values, calculated measures, table names, and rules for the data. Matching of row count alone is not enough, so we also do data checks.
+## Our team
 
-## Recorded results
+Praveen worked on the database schema, dbt models and reader permissions. Akshitha worked on data loading, testing and deployment checks. Thomas worked on rerun checks, SQL queries, performance comparison and API filters.
 
-Acceptance Test Recording:
-The test was performed using our dataset twice, with each run containing 111 patients, 267 organizations, and 5,059 encounters. No rows have been corrected or rejected.
-
-| Check | Result |
-| --- | --- |
-| Primary-key and complete-row hashes across both loads | Identical for all three tables |
-| Base encounter cost total | 609,964.59 USD |
-| Completed duration total | 89,458,859 seconds |
-| Duplicate keys and missing parent references | 0 |
-| Invalid costs, encounters before birth, and stops before starts | 0 |
-| Null death dates | 99 |
-| Encounters starting after a recorded death date | 10 retained warnings |
-
-The ten encounters that start after the recorded death date are all Synthea "Death Certification" encounters, which the simulator schedules after death. They are valid, so we keep their original values and report their encounter IDs as warnings. The full input has no missing stop times; the small fixture verifies that a missing stop time remains valid.
-
-The test result data is stored in (evidence/recorded/load1.json), (evidence/recorded/verify1.json), (evidence/recorded/load2.json), (evidence/recorded/verify2.json), and the (evidence/recorded/rerun_comparison.json). If we conduct the test once more, then timestamp may be different, but the results would remain the same.
-
-## Query the relationships
-
-Open `psql` using the configured environment variables:
-
-```powershell
-psql -X -v ON_ERROR_STOP=1
-```
-
-Once the connection with the database is established, then the following SQL query can be executed for viewing the encounters with patients and organizations details:
-
-```sql
-SELECT e.encounter_id, p.patient_id, p.birth_date,
-       o.organization_id, o.name, e.encounter_class,
-       e.start_time, e.stop_time, e.base_encounter_cost
-FROM source.encounters AS e
-JOIN source.patients AS p ON p.patient_id = e.patient_id
-JOIN source.organizations AS o ON o.organization_id = e.organization_id
-ORDER BY e.encounter_id
-LIMIT 10;
-```
-
-Type `\q` to return to PowerShell.
-
-## Team records
-
-We have already talked about the contributions of our team members and project files in (docs/contributions.md). The test results and other information are available in (docs/integration_notes.md). We have also performed the tests, analyzed the results, and kept the reports for our project.
+[Issues and reviews](docs/contributions.md#phase-3-pull-requests-and-reviews) · [AI disclosure](docs/AI_USAGE.md)
